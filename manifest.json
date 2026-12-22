@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "generatedAt": "2026-12-22T17:29:58.527Z",
+  "expiresAt": "2027-06-20T17:29:58.527Z",
+  "packs": [
+    {
+      "packId": "pack.core.adventures",
+      "version": "1.2.0",
+      "discipline": "all",
+      "minEngineVersion": "1.0.0",
+      "sizeBytes": 37602,
+      "sha256": "c033d023ecccdfb6cc2309c24247592d31efb3b5edf25a184b1353fc16f06937",
+      "ed25519SigBase64": "a0oshLdO1Aqx7GMouj0U1osi9kEmFupbOTSQBxv14k+gMro7cDqSec8Ni02c3Woih8plRG08i3zVgDRHmDE5Cw==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.core.v1.json",
+      "changelogHe": "חבילת בסיס מורחבת עם 19 שאלות פרמטריות מגוונות בכל 7 האיים, ניסוח ספרי לימוד ישראלי וניקוד מלא למוקדמות"
+    }
+  ],
+  "manifestSigBase64": "89n58jPdKfm/IBba0eZhPCaaYB9TTkBbtfyzS5Fxd1WiM+PPoZhNqq4PZLoimYS33WP2Tw2l6nNtSv6se91jBA=="
+}
