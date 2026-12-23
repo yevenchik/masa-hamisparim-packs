@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-23T19:04:55.471Z",
-  "expiresAt": "2027-06-21T19:04:55.471Z",
+  "generatedAt": "2026-12-23T19:09:15.334Z",
+  "expiresAt": "2027-06-21T19:09:15.334Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -15,5 +15,5 @@
       "changelogHe": "חבילת בסיס מורחבת עם 19 שאלות פרמטריות מגוונות בכל 7 האיים, ניסוח ספרי לימוד ישראלי וניקוד מלא למוקדמות"
     }
   ],
-  "manifestSigBase64": "hdUiv8/w55HTdXhoEoE4Zf2FUTqL3CQlkXy6PsWOZQ9+KXdux0UWuQ+W79zDuCx774PyLFDWlVqqedvE0Uj5BA=="
+  "manifestSigBase64": "Tr6XyTpS1ayWhDtw9+PZL6n9pZuBP4EtRZDj2TtfL23xo0KU4NxhDc7U3JlMQCWzhC6BBmDMe3lvb/36CPS5Aw=="
 }
