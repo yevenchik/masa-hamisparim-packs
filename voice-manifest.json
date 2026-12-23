@@ -1,0 +1,32 @@
+{
+  "manifestVersion": 1,
+  "generatedAt": "2026-12-23T19:46:11.090Z",
+  "expiresAt": "2027-12-23T19:46:11.090Z",
+  "voicePacks": [
+    {
+      "packId": "voicepack.he.piper-noa",
+      "version": "1.0.0",
+      "engine": "piper_vits",
+      "displayNameHe": "נועה — קול עברי טבעי (אופליין)",
+      "descriptionHe": "קול עברי רך, טבעי וברור שפועל לגמרי ללא אינטרנט במחשב ובאנדרואיד",
+      "minEngineVersion": "1.0.0",
+      "minRamMb": 1024,
+      "sampleRateHz": 22050,
+      "voices": [
+        {
+          "id": "noa",
+          "labelHe": "נועה",
+          "gender": "female",
+          "defaultForCompanion": "fox"
+        }
+      ],
+      "archiveSizeBytes": 32641464,
+      "installedSizeBytes": 43722468,
+      "sha256": "5906f6f3357d9bf5fc78ab94ed5b5d74fd61cab9a6331487cc8b3a3b17e8253c",
+      "ed25519SigOfSha256Base64": "rl9/X1Z4K532KZIbAvnbGioRqnUV3VV+gdru7OcO/AWmwJcXd5EmocWMFY7F2VWZ/3Cks80DH7ENIyYk3PH7CQ==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-1.0.0.tar.gz",
+      "licenseSummary": "CC BY 4.0 (ReNikud + Piper-he-noa)"
+    }
+  ],
+  "manifestSigBase64": "ThbR4TXNeJgl7xyfn6Em/iB3bsMFmRvd5X5Rg2dJKDkU1ObyR9vad+MRNo962cmlsxkPky5bNv183NMqNn37Dw=="
+}
