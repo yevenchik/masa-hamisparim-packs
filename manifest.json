@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-23T19:09:50.003Z",
-  "expiresAt": "2027-06-21T19:09:50.003Z",
+  "generatedAt": "2026-12-23T19:45:59.292Z",
+  "expiresAt": "2027-06-21T19:45:59.292Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -26,5 +26,5 @@
       "changelogHe": "6 שאלות חדשות ומאומתות ליום 2026-12-23 בנושא גינת ירק, בוסתן וחקלאות"
     }
   ],
-  "manifestSigBase64": "7jlMe/gaoInuSNsJPolrKYudvbH6vPiJNtzz+s9ykg9V35DgUqIQ7bV2376gPJSi9qe4+mJyXIOvn6BpSh/nBA=="
+  "manifestSigBase64": "X315JXh3UAACBQHYhTub/jCAeO5uTVUck3KgF9CTuUurGxf7OGVwFct4X2MfmY/ctnZaOnTgBE+Qcyrbto8kCA=="
 }
