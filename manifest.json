@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-23T19:09:15.334Z",
-  "expiresAt": "2027-06-21T19:09:15.334Z",
+  "generatedAt": "2026-12-23T19:09:50.003Z",
+  "expiresAt": "2027-06-21T19:09:50.003Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -13,7 +13,18 @@
       "ed25519SigBase64": "a0oshLdO1Aqx7GMouj0U1osi9kEmFupbOTSQBxv14k+gMro7cDqSec8Ni02c3Woih8plRG08i3zVgDRHmDE5Cw==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.core.v1.json",
       "changelogHe": "חבילת בסיס מורחבת עם 19 שאלות פרמטריות מגוונות בכל 7 האיים, ניסוח ספרי לימוד ישראלי וניקוד מלא למוקדמות"
+    },
+    {
+      "packId": "pack.ai.daily",
+      "version": "1.0.0",
+      "discipline": "all",
+      "minEngineVersion": "1.0.0",
+      "sizeBytes": 14240,
+      "sha256": "44b0904151f8db99945b56f8c32db0640b25d3007a3b06520e9f5b2a2a37e1a9",
+      "ed25519SigBase64": "MUTOhIL59oZeqwDUERWJnrvWz5d63yxwUS0Y5OyAL/xwLLaKWnBKpLhyEa4gWIlRZb/Gw6/CaclM6dBmWn57Dg==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.ai.daily.json",
+      "changelogHe": "6 שאלות חדשות ומאומתות ליום 2026-12-23 בנושא גינת ירק, בוסתן וחקלאות"
     }
   ],
-  "manifestSigBase64": "Tr6XyTpS1ayWhDtw9+PZL6n9pZuBP4EtRZDj2TtfL23xo0KU4NxhDc7U3JlMQCWzhC6BBmDMe3lvb/36CPS5Aw=="
+  "manifestSigBase64": "7jlMe/gaoInuSNsJPolrKYudvbH6vPiJNtzz+s9ykg9V35DgUqIQ7bV2376gPJSi9qe4+mJyXIOvn6BpSh/nBA=="
 }
