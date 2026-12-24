@@ -1,14 +1,14 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-23T19:46:11.090Z",
-  "expiresAt": "2027-12-23T19:46:11.090Z",
+  "generatedAt": "2026-12-24T06:07:53.305Z",
+  "expiresAt": "2027-12-24T06:07:53.305Z",
   "voicePacks": [
     {
       "packId": "voicepack.he.piper-noa",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "engine": "piper_vits",
-      "displayNameHe": "נועה — קול עברי טבעי (אופליין)",
-      "descriptionHe": "קול עברי רך, טבעי וברור שפועל לגמרי ללא אינטרנט במחשב ובאנדרואיד",
+      "displayNameHe": "נועה (חבילה קלה 31 MB) — קול עברי אופליין",
+      "descriptionHe": "חבילה קומפקטית ומהירה במיוחד לטאבלטים עם זיכרון מוגבל",
       "minEngineVersion": "1.0.0",
       "minRamMb": 1024,
       "sampleRateHz": 22050,
@@ -20,13 +20,13 @@
           "defaultForCompanion": "fox"
         }
       ],
-      "archiveSizeBytes": 32641464,
-      "installedSizeBytes": 43722468,
-      "sha256": "5906f6f3357d9bf5fc78ab94ed5b5d74fd61cab9a6331487cc8b3a3b17e8253c",
-      "ed25519SigOfSha256Base64": "rl9/X1Z4K532KZIbAvnbGioRqnUV3VV+gdru7OcO/AWmwJcXd5EmocWMFY7F2VWZ/3Cks80DH7ENIyYk3PH7CQ==",
-      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-1.0.0.tar.gz",
-      "licenseSummary": "CC BY 4.0 (ReNikud + Piper-he-noa)"
+      "archiveSizeBytes": 32641249,
+      "installedSizeBytes": 43732117,
+      "sha256": "5ec1d4367c2e3d867c4dddc12ec94f7173ef41349c1994b0d63b571a5321f915",
+      "ed25519SigOfSha256Base64": "YGHfl0Hn9/cKe35u3eXqIyPJP7GWpUR2fznFATtlm+SWsX/rBgrX4NaCI+Y/mdN3/X/cMoXpcPDvf2lTrtFZDw==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-1.1.0.tar.gz",
+      "licenseSummary": "CC BY 4.0 (ReNikud v3 + Piper-he-noa)"
     }
   ],
-  "manifestSigBase64": "ThbR4TXNeJgl7xyfn6Em/iB3bsMFmRvd5X5Rg2dJKDkU1ObyR9vad+MRNo962cmlsxkPky5bNv183NMqNn37Dw=="
+  "manifestSigBase64": "oT8EnEyl8JHxaHrfYfplZK87kmbwFRCtQnXCf+qWX1m+H73W1wbqB2bETmbTMP0P/jf8B6OugvOs5TdUnZmKCQ=="
 }

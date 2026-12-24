@@ -1,0 +1,151 @@
+{
+  "manifestVersion": 2,
+  "generatedAt": "2026-12-24T06:07:53.305Z",
+  "expiresAt": "2027-12-24T06:07:53.305Z",
+  "voicePacks": [
+    {
+      "packId": "voicepack.he.bluev3-studio",
+      "version": "1.0.0",
+      "engine": "bluev3_flow",
+      "tier": "studio",
+      "displayNameHe": "אולפן 44.1 kHz — 6 קולות מלווים (אופליין)",
+      "descriptionHe": "איכות אולפן צלולה ב־44.1 kHz עם קול ייחודי לכל מלווה (שועל, ינשוף, רובוט, חתול) ועברית מתמטית מדויקת",
+      "minEngineVersion": "1.0.0",
+      "minRamMb": 5120,
+      "sampleRateHz": 44100,
+      "voices": [
+        {
+          "id": "noa",
+          "labelHe": "נועה",
+          "gender": "female",
+          "defaultForCompanion": "fox"
+        },
+        {
+          "id": "tamar",
+          "labelHe": "תמר",
+          "gender": "female",
+          "defaultForCompanion": "owl"
+        },
+        {
+          "id": "ariel",
+          "labelHe": "אריאל",
+          "gender": "male",
+          "defaultForCompanion": "robot"
+        },
+        {
+          "id": "shira",
+          "labelHe": "שירה",
+          "gender": "female",
+          "defaultForCompanion": "cat"
+        },
+        {
+          "id": "maya",
+          "labelHe": "מאיה",
+          "gender": "female"
+        },
+        {
+          "id": "daniel",
+          "labelHe": "דניאל",
+          "gender": "male"
+        }
+      ],
+      "archiveSizeBytes": 187931819,
+      "installedSizeBytes": 219358231,
+      "sha256": "e2723bbca82c374c10c6db5e4845fcabf6faf5633509d369aa71ed67e7b19a6d",
+      "ed25519SigOfSha256Base64": "NaBLaHB7msBoV9dGCrz/w7u3LspgUjO7maN2HBjmqbQgtgVMgdBE1MqGcdSKymXPDqFDL0FrjfLTG9MBM3jwBQ==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-1.0.0/part-00.bin",
+      "parts": [
+        {
+          "index": 0,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-1.0.0/part-00.bin",
+          "sizeBytes": 47185920,
+          "sha256": "0d0001cbec1512374490edaaf5811e72e2ffe67b4fc9e8bd85028d5c40e83c00"
+        },
+        {
+          "index": 1,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-1.0.0/part-01.bin",
+          "sizeBytes": 47185920,
+          "sha256": "598c71032e091d23f2a18665f9ee20b9697f065d8fbdd98366fcfbef11f85f4c"
+        },
+        {
+          "index": 2,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-1.0.0/part-02.bin",
+          "sizeBytes": 47185920,
+          "sha256": "c8ed065599af6f5849656937aa3b483a9f9c9a351664d85b9a776244c9fe016e"
+        },
+        {
+          "index": 3,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-1.0.0/part-03.bin",
+          "sizeBytes": 46374059,
+          "sha256": "e8c7c9b56c71fd0fdab1769ba792e7f1ab0bf9c90ecca67ab7d6f2beb646f224"
+        }
+      ],
+      "licenseSummary": "MIT / OpenRAIL-M / CC BY 4.0 (BlueTTS v3.0.1 + ReNikud v3)"
+    },
+    {
+      "packId": "voicepack.he.piper-noa-fp32",
+      "version": "2.0.0",
+      "engine": "piper_vits",
+      "tier": "balanced",
+      "displayNameHe": "נועה HD (FP32) — קול עברי מאוזן (אופליין)",
+      "descriptionHe": "קול עברי נקי ללא רעשי דחיסה עם הגייה מתמטית מדויקת, מתאים לכל טאבלט ומחשב",
+      "minEngineVersion": "1.0.0",
+      "minRamMb": 2048,
+      "sampleRateHz": 22050,
+      "voices": [
+        {
+          "id": "noa",
+          "labelHe": "נועה",
+          "gender": "female",
+          "defaultForCompanion": "fox"
+        }
+      ],
+      "archiveSizeBytes": 88118652,
+      "installedSizeBytes": 97691975,
+      "sha256": "4fe0a36887553dad40b301377c36b2b5690fe9259dc0a4cb912c6b0d5f981264",
+      "ed25519SigOfSha256Base64": "nmD9bCdHIvgKeaN10fadzDZKE52SRhXsssKThEzgrtLDUeDIwKRrIEuj8YbDXeTsj/JORt71qBNwqPN+j822AA==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-fp32-2.0.0/part-00.bin",
+      "parts": [
+        {
+          "index": 0,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-fp32-2.0.0/part-00.bin",
+          "sizeBytes": 47185920,
+          "sha256": "c282e7367a2749714d633c838bcfb337b1a829d3e15c4bff2d4a62398337e71c"
+        },
+        {
+          "index": 1,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-fp32-2.0.0/part-01.bin",
+          "sizeBytes": 40932732,
+          "sha256": "9eaef60ad02a992daa8bffbaa61da33e8514482e558984e000e646c556fd6dd9"
+        }
+      ],
+      "licenseSummary": "CC BY 4.0 (ReNikud v3 + Piper-he-noa FP32)"
+    },
+    {
+      "packId": "voicepack.he.piper-noa",
+      "version": "1.1.0",
+      "engine": "piper_vits",
+      "displayNameHe": "נועה (חבילה קלה 31 MB) — קול עברי אופליין",
+      "descriptionHe": "חבילה קומפקטית ומהירה במיוחד לטאבלטים עם זיכרון מוגבל",
+      "minEngineVersion": "1.0.0",
+      "minRamMb": 1024,
+      "sampleRateHz": 22050,
+      "voices": [
+        {
+          "id": "noa",
+          "labelHe": "נועה",
+          "gender": "female",
+          "defaultForCompanion": "fox"
+        }
+      ],
+      "archiveSizeBytes": 32641249,
+      "installedSizeBytes": 43732117,
+      "sha256": "5ec1d4367c2e3d867c4dddc12ec94f7173ef41349c1994b0d63b571a5321f915",
+      "ed25519SigOfSha256Base64": "YGHfl0Hn9/cKe35u3eXqIyPJP7GWpUR2fznFATtlm+SWsX/rBgrX4NaCI+Y/mdN3/X/cMoXpcPDvf2lTrtFZDw==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-1.1.0.tar.gz",
+      "licenseSummary": "CC BY 4.0 (ReNikud v3 + Piper-he-noa)",
+      "tier": "compact"
+    }
+  ],
+  "manifestSigBase64": "hIF0Nyc5kpS6eDyOnckXmRdy5ILaZLd+ArzjOLdbIgVQ+2jz+TKGbdnc/dEeRbmnRvz/rCbtp4pWHxgcTtoSBA=="
+}
