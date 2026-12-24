@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-24T06:51:12.046Z",
-  "expiresAt": "2027-06-22T06:51:12.046Z",
+  "generatedAt": "2026-12-24T09:53:43.442Z",
+  "expiresAt": "2027-06-22T09:53:43.442Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -16,15 +16,15 @@
     },
     {
       "packId": "pack.ai.daily",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "discipline": "all",
       "minEngineVersion": "1.0.0",
-      "sizeBytes": 14240,
-      "sha256": "44b0904151f8db99945b56f8c32db0640b25d3007a3b06520e9f5b2a2a37e1a9",
-      "ed25519SigBase64": "MUTOhIL59oZeqwDUERWJnrvWz5d63yxwUS0Y5OyAL/xwLLaKWnBKpLhyEa4gWIlRZb/Gw6/CaclM6dBmWn57Dg==",
+      "sizeBytes": 31871,
+      "sha256": "7188f189c161cabae2af9f9a2688ae5d48413e9bfa8ea8aac276c6f057e3ae2e",
+      "ed25519SigBase64": "47yvMGaxnrLMLgN8UArpTIRb+VpbCx1XBjYitI1iaD6Zv9PtK+VmxqTvkZ7GSaT5gL0EXC4Bvb+vEqGUX9HdBw==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.ai.daily.json",
-      "changelogHe": "6 שאלות חדשות ומאומתות ליום 2026-12-23 בנושא גינת ירק, בוסתן וחקלאות"
+      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-24 בנושא ים, צדפים, שוניות וגלים"
     }
   ],
-  "manifestSigBase64": "J4AuGvF6Ko9iCNrtiPZNpZUMBj6l3+jPsQjdFkMw7daWKlp7NL/ShKGjTuuEZkGZaIVh6Qp3B0AeLUm3J2nuDQ=="
+  "manifestSigBase64": "OLDUp2GmmOmmC/N+Z6wucyxj7umJ25HFtPW5TJ3cNuc7+FM7U7GVg4zdvgS7YYhAVycEuE8ehMFhDncE1XHxCg=="
 }
