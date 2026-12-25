@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-24T09:53:43.442Z",
-  "expiresAt": "2027-06-22T09:53:43.442Z",
+  "generatedAt": "2026-12-25T09:56:04.582Z",
+  "expiresAt": "2027-06-23T09:56:04.582Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -16,15 +16,15 @@
     },
     {
       "packId": "pack.ai.daily",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "discipline": "all",
       "minEngineVersion": "1.0.0",
-      "sizeBytes": 31871,
-      "sha256": "7188f189c161cabae2af9f9a2688ae5d48413e9bfa8ea8aac276c6f057e3ae2e",
-      "ed25519SigBase64": "47yvMGaxnrLMLgN8UArpTIRb+VpbCx1XBjYitI1iaD6Zv9PtK+VmxqTvkZ7GSaT5gL0EXC4Bvb+vEqGUX9HdBw==",
+      "sizeBytes": 35803,
+      "sha256": "3eb96ee74b6d89720f2f4d0c5c9fe8bba4fc114bdd925dd973333921b3917ed0",
+      "ed25519SigBase64": "+YG4PDqwh5duJ4RQ+cbOWLnHzbB6LHrzlCkmC55HAVoxDKYrGkKmRC7vupArOaP7frQAqx2ECkO5YhjTbh2xCw==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.ai.daily.json",
-      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-24 בנושא ים, צדפים, שוניות וגלים"
+      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-25 בנושא רובוטיקה, מדע והמצאות חכמות"
     }
   ],
-  "manifestSigBase64": "OLDUp2GmmOmmC/N+Z6wucyxj7umJ25HFtPW5TJ3cNuc7+FM7U7GVg4zdvgS7YYhAVycEuE8ehMFhDncE1XHxCg=="
+  "manifestSigBase64": "q7UapSfLIAfIK+EIDn/siV6yMNSywZWU1uHpi3kBbewpRI7y9rHoYxHEOtA8JQ5wv8wyMztk+LUvU9M65+zUDQ=="
 }
