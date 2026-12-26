@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-25T09:56:04.582Z",
-  "expiresAt": "2027-06-23T09:56:04.582Z",
+  "generatedAt": "2026-12-26T09:28:19.187Z",
+  "expiresAt": "2027-06-24T09:28:19.187Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -16,15 +16,15 @@
     },
     {
       "packId": "pack.ai.daily",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "discipline": "all",
       "minEngineVersion": "1.0.0",
-      "sizeBytes": 35803,
-      "sha256": "3eb96ee74b6d89720f2f4d0c5c9fe8bba4fc114bdd925dd973333921b3917ed0",
-      "ed25519SigBase64": "+YG4PDqwh5duJ4RQ+cbOWLnHzbB6LHrzlCkmC55HAVoxDKYrGkKmRC7vupArOaP7frQAqx2ECkO5YhjTbh2xCw==",
+      "sizeBytes": 35308,
+      "sha256": "a42ab802302c261784851920a521a980546d2e56af0d3ed870df02926d71b2af",
+      "ed25519SigBase64": "7DuHtxEbKT6fbFeVVvnX1Ho5v7jOnPxB6UWH2GgPxoOfGbrkNw6RksxyjyykPZHFF9CAhwiGG1MsPOkXRmKgDA==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.ai.daily.json",
-      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-25 בנושא רובוטיקה, מדע והמצאות חכמות"
+      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-26 בנושא משחקי קופסה, פאזלים וחידות"
     }
   ],
-  "manifestSigBase64": "q7UapSfLIAfIK+EIDn/siV6yMNSywZWU1uHpi3kBbewpRI7y9rHoYxHEOtA8JQ5wv8wyMztk+LUvU9M65+zUDQ=="
+  "manifestSigBase64": "vkl83XdBAC0Hu+1l3FB9JczUC6rGeTiL3ZJ3bBJhzZIhzKX3ZlF0qqZ9+VZMdirW+IGATFxRtF+hmlucsVkSCQ=="
 }

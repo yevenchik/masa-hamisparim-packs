@@ -1,12 +1,486 @@
 {
   "schemaVersion": 1,
   "packId": "pack.ai.daily",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "discipline": "all",
   "minEngineVersion": "1.0.0",
-  "titleHe": "חבילת היום (2026-12-25): רובוטיקה, מדע והמצאות חכמות",
-  "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-25 בנושא רובוטיקה, מדע והמצאות חכמות",
+  "titleHe": "חבילת היום (2026-12-26): משחקי קופסה, פאזלים וחידות",
+  "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-26 בנושא משחקי קופסה, פאזלים וחידות",
   "templates": [
+    {
+      "templateId": "daily.20261226.arith.mul_table_10.boxes_3",
+      "skillId": "arith.mul_table_10",
+      "microLevels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "promptHe": "סידרו {{r}} קופסאות, ובכל אחת שמו {{c}} עפרונות צבעוניים. כמה עפרונות צבעוניים יש בסך הכול?",
+      "mathExprLtr": "{{r}} × {{c}} = ?",
+      "mentalMathTipHe": "זכרו חוק החילוף: {{r}} × {{c}} שווה תמיד ל־{{c}} × {{r}}!",
+      "interactionType": "keypad_number",
+      "params": {
+        "r": {
+          "min": 3,
+          "max": 10
+        },
+        "c": {
+          "min": 3,
+          "max": 10
+        }
+      },
+      "answerExpr": "r * c",
+      "answerType": "number",
+      "hintsHe": [
+        "כפל הוא חיבור של {{r}} קבוצות שוות שבכל אחת {{c}}.",
+        "חשבו {{r}} × {{c}} (אפשר גם לספור בקפיצות של {{c}})."
+      ],
+      "summaryHe": "בסך הכול יש {{r * c}} עפרונות צבעוניים.",
+      "steps": [
+        {
+          "titleHe": "שלב 1 — מתרגמים לכפל",
+          "bodyHe": "יש {{r}} קופסאות עם {{c}} עפרונות צבעוניים בכל אחת.",
+          "mathExprLtr": "{{r}} × {{c}}"
+        },
+        {
+          "titleHe": "שלב 2 — מחשבים את המכפלה",
+          "bodyHe": "מכפילים {{r}} ב־{{c}}.",
+          "mathExprLtr": "{{r}} × {{c}} = {{r * c}}"
+        }
+      ],
+      "misconceptions": [
+        {
+          "misconceptionId": "MUL_ADDED_INSTEAD",
+          "matchExpr": "submitted == r + c",
+          "feedbackHe": "חיברתם במקום לכפול! בכל קבוצה יש {{c}} פריטים."
+        },
+        {
+          "misconceptionId": "MUL_OFF_BY_ONE_GROUP",
+          "matchExpr": "abs(submitted - r * c) == c || abs(submitted - r * c) == r",
+          "feedbackHe": "פספסתם קבוצה אחת בכפל — בדקו את מספר הקבוצות שוב!"
+        }
+      ],
+      "visualKind": "area_model",
+      "visualExprs": {
+        "rows": "r",
+        "cols": "c"
+      }
+    },
+    {
+      "templateId": "daily.20261226.frac.add_sub_like.pizza_itai",
+      "skillId": "frac.add_sub_like",
+      "microLevels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "promptHe": "איתי אכל {{a}}/{{d}} מעוגה ומאיה אכלה {{b}}/{{d}} מאותה עוגה. איזה חלק מהעוגה אכלו יחד?",
+      "mathExprLtr": "{{a}}/{{d}} + {{b}}/{{d}} = ?",
+      "mentalMathTipHe": "חלקי עוגה באותו גודל? שומרים על המכנה ומחברים רק את המונים!",
+      "interactionType": "keypad_fraction",
+      "params": {
+        "d": {
+          "choices": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "a": {
+          "min": 1,
+          "max": 3
+        },
+        "b": {
+          "min": 1,
+          "max": 3
+        }
+      },
+      "constraints": [
+        "a + b < d"
+      ],
+      "answerExpr": "(a + b) / d",
+      "answerType": "fraction",
+      "hintsHe": [
+        "כשהמכנים שווים ({{d}}), המכנה נשאר זהה בתשובה.",
+        "חברו את המונים בלבד: {{a}} + {{b}}."
+      ],
+      "summaryHe": "יחד אכלו {{a + b}}/{{d}} מהעוגה.",
+      "steps": [
+        {
+          "titleHe": "שלב 1 — שומרים על המכנה",
+          "bodyHe": "שני השברים מחולקים ל־{{d}} חלקים שווים, לכן המכנה נשאר {{d}}."
+        },
+        {
+          "titleHe": "שלב 2 — מחברים מונים",
+          "bodyHe": "מחברים {{a}} ועוד {{b}}.",
+          "mathExprLtr": "{{a}}/{{d}} + {{b}}/{{d}} = {{a + b}}/{{d}}"
+        }
+      ],
+      "misconceptions": [
+        {
+          "misconceptionId": "FRAC_ADD_DENOMINATORS",
+          "matchExpr": "abs(submitted - (a + b) / (d * 2)) < 0.001",
+          "feedbackHe": "חיברתם גם את המכנים! בחיבור שברים עם מכנה זהה מחברים רק מונים."
+        }
+      ],
+      "visualKind": "fraction_bars",
+      "visualExprs": {
+        "n1": "a",
+        "d1": "d",
+        "n2": "b",
+        "d2": "d"
+      }
+    },
+    {
+      "templateId": "daily.20261226.geo.perim_area_rect.garden_perim",
+      "skillId": "geo.perim_area_rect",
+      "microLevels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "promptHe": "מדדו חלקת ירק מלבנית שאורכה {{w}} מטרים ורוחבה {{h}} מטרים. מהו ההיקף שלה (במטרים)?",
+      "mentalMathTipHe": "היקף = גדר מסביב (חיבור), שטח = מרצפות בפנים (כפל).",
+      "interactionType": "keypad_number",
+      "params": {
+        "w": {
+          "min": 5,
+          "max": 13
+        },
+        "h": {
+          "min": 3,
+          "max": 8
+        }
+      },
+      "constraints": [
+        "w > h"
+      ],
+      "answerExpr": "2 * (w + h)",
+      "answerType": "number",
+      "hintsHe": [
+        "היקף הוא סכום כל 4 הצלעות מסביב למלבן.",
+        "חשבו 2 × ({{w}} + {{h}})."
+      ],
+      "summaryHe": "ההיקף הוא {{2 * (w + h)}} מטרים.",
+      "steps": [
+        {
+          "titleHe": "שלב 1 — מחברים אורך ורוחב",
+          "bodyHe": "מחברים שתי צלעות סמוכות.",
+          "mathExprLtr": "{{w}} + {{h}} = {{w + h}}"
+        },
+        {
+          "titleHe": "שלב 2 — כופלים ב־2",
+          "bodyHe": "יש 2 זוגות של צלעות שוות.",
+          "mathExprLtr": "2 × {{w + h}} = {{2 * (w + h)}}"
+        }
+      ],
+      "misconceptions": [
+        {
+          "misconceptionId": "GEO_HALF_PERIMETER",
+          "matchExpr": "submitted == w + h",
+          "feedbackHe": "חיברתם רק 2 צלעות — הוסיפו גם את שתי הצלעות הנגדיות!"
+        },
+        {
+          "misconceptionId": "GEO_PERIMETER_AREA_SWAP",
+          "matchExpr": "submitted == w * h",
+          "feedbackHe": "חישבתם שטח במקום היקף! להיקף מחברים את כל הצלעות."
+        }
+      ],
+      "visualKind": "geometry_canvas",
+      "visualExprs": {
+        "shape": "rect",
+        "w": "w",
+        "h": "h",
+        "highlight": "perimeter"
+      }
+    },
+    {
+      "templateId": "daily.20261226.meas.make_change.book_omer",
+      "skillId": "meas.make_change",
+      "microLevels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "promptHe": "עומר קנה ספר הרפתקאות ב־{{price}} ₪ ושילם בשטר של {{paid}} ₪. כמה שקלים עודף מגיעים?",
+      "promptNikudHe": "עֹמֶר קָנָה סֵפֶר הַרְפַּתְקָאוֹת בְּ־{{price}} ₪ וְשִׁלֵּם בִּשְׁטָר שֶׁל {{paid}} ₪. כַּמָּה שְׁקָלִים עֹדֶף מַגִּיעִים?",
+      "mathExprLtr": "{{paid}} - {{price}} = ?",
+      "mentalMathTipHe": "בדקו עודף בחיבור: מחיר + עודף = השטר ששילמתם!",
+      "interactionType": "keypad_number",
+      "params": {
+        "paid": {
+          "choices": [
+            20,
+            50
+          ]
+        },
+        "price": {
+          "min": 7,
+          "max": 18
+        }
+      },
+      "constraints": [
+        "paid > price"
+      ],
+      "answerExpr": "paid - price",
+      "answerType": "number",
+      "hintsHe": [
+        "כדי לחשב עודף, מחסרים את המחיר מן השטר ששולם.",
+        "חשבו {{paid}} פחות {{price}}."
+      ],
+      "summaryHe": "העודף שמגיע הוא {{paid - price}} ₪.",
+      "steps": [
+        {
+          "titleHe": "שלב 1 — בונים תרגיל עודף",
+          "bodyHe": "מחסרים את מחיר הקנייה מהשטר.",
+          "mathExprLtr": "{{paid}} - {{price}}"
+        },
+        {
+          "titleHe": "שלב 2 — מוצאים את ההפרש",
+          "bodyHe": "ההפרש הוא העודף בשקלים.",
+          "mathExprLtr": "{{paid}} - {{price}} = {{paid - price}}"
+        }
+      ],
+      "misconceptions": [
+        {
+          "misconceptionId": "CHANGE_ADD_INSTEAD_SUB",
+          "matchExpr": "submitted == paid + price",
+          "feedbackHe": "חיברתם במקום לחסר! העודף הוא מה שנשאר אחרי שמשלמים את המחיר."
+        }
+      ]
+    },
+    {
+      "templateId": "daily.20261226.logic.story_add_sub.marbles_yoav",
+      "skillId": "logic.story_add_sub",
+      "microLevels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "promptHe": "ליואב היו {{start}} גולות. בבוקר יואב אסף עוד {{add}} גולות, ובצהריים נתן למאיה {{give}} גולות. כמה גולות יש ליואב בסוף היום?",
+      "promptNikudHe": "לְיוֹאָב הָיוּ {{start}} גּוּלוֹת. בַּבֹּקֶר יוֹאָב אָסַף עוֹד {{add}} גּוּלוֹת, וּבַצָּהֳרַיִם נָתַן לְמָאיָה {{give}} גּוּלוֹת. כַּמָּה גּוּלוֹת יֵשׁ לְיוֹאָב בְּסוֹף הַיּוֹם?",
+      "mentalMathTipHe": "בבעיה דו־שלבית מסמנים כל שלב בנפרד ולא מדלגים על אף נתון.",
+      "interactionType": "keypad_number",
+      "params": {
+        "start": {
+          "min": 14,
+          "max": 35
+        },
+        "add": {
+          "min": 6,
+          "max": 15
+        },
+        "give": {
+          "min": 4,
+          "max": 10
+        }
+      },
+      "constraints": [
+        "start + add - give > 5"
+      ],
+      "answerExpr": "start + add - give",
+      "answerType": "number",
+      "hintsHe": [
+        "פרקו לשני שלבים: קודם מחברים {{start}} + {{add}}.",
+        "מהתוצאה שקיבלתם ({{start + add}}), מחסרים {{give}}."
+      ],
+      "summaryHe": "בסוף היום יש ליואב {{start + add - give}} גולות.",
+      "steps": [
+        {
+          "titleHe": "שלב 1 — מוסיפים את מה שנאסף",
+          "bodyHe": "מחברים {{start}} ועוד {{add}}.",
+          "mathExprLtr": "{{start}} + {{add}} = {{start + add}}"
+        },
+        {
+          "titleHe": "שלב 2 — מחסרים את מה שניתן",
+          "bodyHe": "מחסרים {{give}} מתוך {{start + add}}.",
+          "mathExprLtr": "{{start + add}} - {{give}} = {{start + add - give}}"
+        }
+      ],
+      "misconceptions": [
+        {
+          "misconceptionId": "STORY_WRONG_OP",
+          "matchExpr": "submitted == start + add + give || submitted == start - add + give",
+          "feedbackHe": "בדקו כל פעולה בסיפור: כשמוסיפים מחברים, וכשנותנים מחסרים!"
+        }
+      ]
+    },
+    {
+      "templateId": "daily.20261226.data.mean_average.scores_stickers",
+      "skillId": "data.mean_average",
+      "microLevels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "promptHe": "ב־3 ימים של פעילות אספו {{avg - spread}}, {{avg}} ו־{{avg + spread}} מדבקות. מהו הממוצע היומי?",
+      "mentalMathTipHe": "כשההפרשים משני הצדדים שווים, הממוצע הוא בדיוק הערך שבאמצע!",
+      "interactionType": "keypad_number",
+      "params": {
+        "avg": {
+          "min": 8,
+          "max": 20
+        },
+        "spread": {
+          "min": 2,
+          "max": 5
+        }
+      },
+      "answerExpr": "avg",
+      "answerType": "number",
+      "hintsHe": [
+        "חברו את שלושת המספרים יחד.",
+        "חלקו את הסכום הכולל במספר הימים (3)."
+      ],
+      "summaryHe": "הממוצע היומי הוא {{avg}} מדבקות.",
+      "steps": [
+        {
+          "titleHe": "שלב 1 — סוכמים את הנתונים",
+          "bodyHe": "מחברים את שלושת הערכים.",
+          "mathExprLtr": "{{avg - spread}} + {{avg}} + {{avg + spread}} = {{avg * 3}}"
+        },
+        {
+          "titleHe": "שלב 2 — מחלקים בכמות",
+          "bodyHe": "מחלקים את הסכום ב־3 ימים.",
+          "mathExprLtr": "{{avg * 3}} ÷ 3 = {{avg}}"
+        }
+      ],
+      "misconceptions": [
+        {
+          "misconceptionId": "MEAN_FORGOT_DIVIDE",
+          "matchExpr": "submitted == avg * 3",
+          "feedbackHe": "מצאתם את הסכום הכולל — אל תשכחו לחלק במספר הימים (3)!"
+        }
+      ]
+    },
+    {
+      "templateId": "daily.20261226.num.place_value_100.bags_stickers",
+      "skillId": "num.place_value_100",
+      "microLevels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "promptHe": "ארזו {{t}} שקיות שבכל אחת מהן 10 מדבקות, ועוד {{o}} מדבקות בודדות. כמה מדבקות יש בסך הכול?",
+      "promptNikudHe": "אָרְזוּ {{t}} שַׂקִּיּוֹת שֶׁבְּכָל אַחַת מֵהֶן 10 מַדְבֵּקוֹת, וְעוֹד {{o}} מַדְבֵּקוֹת בּוֹדְדוֹת. כַּמָּה מַדְבֵּקוֹת יֵשׁ בְּסַךְ הַכֹּל?",
+      "mentalMathTipHe": "ספרת העשרות נכתבת משמאל וספרת האחדות מימין.",
+      "interactionType": "keypad_number",
+      "params": {
+        "t": {
+          "min": 2,
+          "max": 9
+        },
+        "o": {
+          "min": 1,
+          "max": 9
+        }
+      },
+      "constraints": [
+        "t != o"
+      ],
+      "answerExpr": "t * 10 + o",
+      "answerType": "number",
+      "hintsHe": [
+        "כל שקית של 10 שווה עשרת אחת.",
+        "כפלו {{t}} × 10 והוסיפו {{o}}."
+      ],
+      "summaryHe": "בסך הכול יש {{t * 10 + o}} מדבקות.",
+      "steps": [
+        {
+          "titleHe": "שלב 1 — ערך העשרות",
+          "bodyHe": "{{t}} שקיות של 10 שוות {{t * 10}}.",
+          "mathExprLtr": "{{t}} × 10 = {{t * 10}}"
+        },
+        {
+          "titleHe": "שלב 2 — מוסיפים אחדות",
+          "bodyHe": "מחברים {{t * 10}} ועוד {{o}}.",
+          "mathExprLtr": "{{t * 10}} + {{o}} = {{t * 10 + o}}"
+        }
+      ],
+      "misconceptions": [
+        {
+          "misconceptionId": "PV_SUM_DIGITS",
+          "matchExpr": "submitted == t + o",
+          "feedbackHe": "חיברתם את מספר השקיות למספר הבודדים כאילו כל שקית שווה 1!"
+        },
+        {
+          "misconceptionId": "PV_SWAP_TENS_ONES",
+          "matchExpr": "submitted == o * 10 + t",
+          "feedbackHe": "החלפתם בין ספרת העשרות לספרת האחדות!"
+        }
+      ]
+    },
+    {
+      "templateId": "daily.20261226.arith.add_20_cross10.stickers_itai",
+      "skillId": "arith.add_20_cross10",
+      "microLevels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "promptHe": "לאיתי יש {{a}} מדבקות, ומאיה נתנה לו עוד {{b}} מדבקות. כמה מדבקות יש לאיתי עכשיו?",
+      "promptNikudHe": "לְאִיתַי יֵשׁ {{a}} מַדְבֵּקוֹת, וְמָאיָה נָתְנָה לוֹ עוֹד {{b}} מַדְבֵּקוֹת. כַּמָּה מַדְבֵּקוֹת יֵשׁ לְאִיתַי עַכְשָׁו?",
+      "mathExprLtr": "{{a}} + {{b}} = ?",
+      "mentalMathTipHe": "השלמה ל־10 הופכת כל חיבור עם המרה לפעולה זריזה בראש!",
+      "interactionType": "keypad_number",
+      "params": {
+        "a": {
+          "min": 6,
+          "max": 9
+        },
+        "b": {
+          "min": 3,
+          "max": 9
+        }
+      },
+      "constraints": [
+        "a + b > 10",
+        "a + b <= 18"
+      ],
+      "answerExpr": "a + b",
+      "answerType": "number",
+      "hintsHe": [
+        "כמה חסר ל־{{a}} כדי להשלים לעשרת שלמה (10)?",
+        "מעבירים {{10 - a}} מתוך {{b}} כדי לקבל 10, ומוסיפים את {{b - (10 - a)}} שנשארו."
+      ],
+      "summaryHe": "ביחד יש {{a + b}} מדבקות!",
+      "steps": [
+        {
+          "titleHe": "שלב 1 — משלימים ל־10",
+          "bodyHe": "מ־{{a}} חסרים {{10 - a}} כדי להגיע ל־10.",
+          "mathExprLtr": "{{a}} + {{10 - a}} = 10"
+        },
+        {
+          "titleHe": "שלב 2 — מחברים את היתרה",
+          "bodyHe": "מתוך {{b}} נשארו {{b - (10 - a)}}, ומחברים עם 10.",
+          "mathExprLtr": "10 + {{b - (10 - a)}} = {{a + b}}"
+        }
+      ],
+      "misconceptions": [
+        {
+          "misconceptionId": "ADD_OFF_BY_ONE_COUNT",
+          "matchExpr": "abs(submitted - (a + b)) == 1",
+          "feedbackHe": "קרוב מאוד! בדקו שלא התחלתם לספור מהמספר {{a}} עצמו."
+        }
+      ],
+      "visualKind": "ten_frame",
+      "visualExprs": {
+        "a": "a",
+        "b": "b",
+        "move": "10 - a"
+      }
+    },
     {
       "templateId": "daily.20261225.arith.sub_100_regroup.puzzle_yoav",
       "skillId": "arith.sub_100_regroup",
@@ -490,491 +964,6 @@
           "misconceptionId": "PV_SWAP_TENS_ONES",
           "matchExpr": "submitted == o * 10 + t",
           "feedbackHe": "החלפתם בין ספרת העשרות לספרת האחדות!"
-        }
-      ]
-    },
-    {
-      "templateId": "daily.20261224.arith.sub_20_cross10.acorns_maya",
-      "skillId": "arith.sub_20_cross10",
-      "microLevels": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "promptHe": "למאיה היו {{a}} בלוטים. מאיה נתנה ליואב {{b}} בלוטים. כמה בלוטים נשארו למאיה?",
-      "promptNikudHe": "לְמָאיָה הָיוּ {{a}} בַּלּוּטִים. מָאיָה נָתְנָה לְיוֹאָב {{b}} בַּלּוּטִים. כַּמָּה בַּלּוּטִים נִשְׁאֲרוּ לְמָאיָה?",
-      "mathExprLtr": "{{a}} - {{b}} = ?",
-      "mentalMathTipHe": "בחיסור דרך 10 קופצים קודם לעשרת השלמה ואז מורידים את השאר.",
-      "interactionType": "keypad_number",
-      "params": {
-        "a": {
-          "min": 11,
-          "max": 18
-        },
-        "b": {
-          "min": 3,
-          "max": 9
-        }
-      },
-      "constraints": [
-        "a - b < 10",
-        "a - b >= 2"
-      ],
-      "answerExpr": "a - b",
-      "answerType": "number",
-      "hintsHe": [
-        "רדו קודם מ־{{a}} עד 10 (ירידה של {{a - 10}}).",
-        "נשאר לרדת עוד {{b - (a - 10)}} מתחת ל־10."
-      ],
-      "summaryHe": "נשארו למאיה {{a - b}} בלוטים.",
-      "steps": [
-        {
-          "titleHe": "שלב 1 — יורדים עד 10",
-          "bodyHe": "מורידים {{a - 10}} מ־{{a}} כדי לנחות על 10.",
-          "mathExprLtr": "{{a}} - {{a - 10}} = 10"
-        },
-        {
-          "titleHe": "שלב 2 — מורידים את מה שנשאר",
-          "bodyHe": "נשאר להוריד עוד {{b - (a - 10)}} מ־10.",
-          "mathExprLtr": "10 - {{b - (a - 10)}} = {{a - b}}"
-        }
-      ],
-      "misconceptions": [
-        {
-          "misconceptionId": "ADD_OFF_BY_ONE_COUNT",
-          "matchExpr": "abs(submitted - (a - b)) == 1",
-          "feedbackHe": "בדקו שוב את הירידה האחרונה מ־10 — התוצאה קרובה ב־1!"
-        }
-      ],
-      "visualKind": "number_line",
-      "visualExprs": {
-        "min": "0",
-        "max": "20",
-        "step": "2",
-        "start": "a",
-        "delta": "-b"
-      }
-    },
-    {
-      "templateId": "daily.20261224.arith.sub_100_regroup.sketchbook_noa",
-      "skillId": "arith.sub_100_regroup",
-      "microLevels": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "promptHe": "לנועה היו {{aTens * 10 + aOnes}} ₪, ונועה קנתה מחברת ציור ב־{{bTens * 10 + bOnes}} ₪. כמה שקלים נשארו?",
-      "promptNikudHe": "לְנוֹעָה הָיוּ {{aTens * 10 + aOnes}} ₪, וְנוֹעָה קָנְתָה מַחְבֶּרֶת צִיּוּר בְּ־{{bTens * 10 + bOnes}} ₪. כַּמָּה שְׁקָלִים נִשְׁאֲרוּ?",
-      "mathExprLtr": "{{aTens * 10 + aOnes}} - {{bTens * 10 + bOnes}} = ?",
-      "mentalMathTipHe": "תמיד בדקו חיסור בעזרת חיבור הפוך: עודף + מחיר = הסכום ההתחלתי!",
-      "interactionType": "keypad_number",
-      "params": {
-        "aTens": {
-          "min": 4,
-          "max": 8
-        },
-        "aOnes": {
-          "min": 1,
-          "max": 4
-        },
-        "bTens": {
-          "min": 1,
-          "max": 3
-        },
-        "bOnes": {
-          "min": 6,
-          "max": 9
-        }
-      },
-      "constraints": [
-        "aTens > bTens",
-        "bOnes > aOnes"
-      ],
-      "answerExpr": "(aTens * 10 + aOnes) - (bTens * 10 + bOnes)",
-      "answerType": "number",
-      "hintsHe": [
-        "שימו לב לאחדות: {{aOnes}} קטן מ־{{bOnes}}, לכן פורטים עשרת אחת.",
-        "מחסרים {{bOnes}} מ־{{aOnes + 10}}, ואז {{bTens}} עשרות מ־{{aTens - 1}} עשרות."
-      ],
-      "summaryHe": "נשארו {{(aTens * 10 + aOnes) - (bTens * 10 + bOnes)}} ₪.",
-      "steps": [
-        {
-          "titleHe": "שלב 1 — פריטת עשרת",
-          "bodyHe": "פורטים עשרת ל־10 אחדות ומקבלים {{aTens - 1}} עשרות ו־{{aOnes + 10}} אחדות."
-        },
-        {
-          "titleHe": "שלב 2 — חיסור אחדות ועשרות",
-          "bodyHe": "{{aOnes + 10}} פחות {{bOnes}} שווה {{aOnes + 10 - bOnes}}, ו־{{aTens - 1}} פחות {{bTens}} עשרות שווה {{(aTens - 1 - bTens) * 10}}.",
-          "mathExprLtr": "{{aTens * 10 + aOnes}} - {{bTens * 10 + bOnes}} = {{(aTens * 10 + aOnes) - (bTens * 10 + bOnes)}}"
-        }
-      ],
-      "misconceptions": [
-        {
-          "misconceptionId": "SUB_SMALLER_FROM_LARGER",
-          "matchExpr": "submitted == (aTens - bTens) * 10 + (bOnes - aOnes)",
-          "feedbackHe": "הפכתם את סדר האחדות במקום לפרוט עשרת אחת!"
-        },
-        {
-          "misconceptionId": "SUB_FORGOT_DEC_TENS",
-          "matchExpr": "submitted == (aTens - bTens) * 10 + (aOnes + 10 - bOnes)",
-          "feedbackHe": "פרטתם עשרת מצוין, אבל שכחתם להקטין את ספרת העשרות ב־1!"
-        }
-      ],
-      "visualKind": "vertical_algo",
-      "visualExprs": {
-        "op": "sub",
-        "top": "aTens * 10 + aOnes",
-        "bottom": "bTens * 10 + bOnes"
-      }
-    },
-    {
-      "templateId": "daily.20261224.arith.mul_table_10.trays_3",
-      "skillId": "arith.mul_table_10",
-      "microLevels": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "promptHe": "סידרו {{r}} מגשים, ובכל אחד שמו {{c}} עוגיות. כמה עוגיות יש בסך הכול?",
-      "mathExprLtr": "{{r}} × {{c}} = ?",
-      "mentalMathTipHe": "זכרו חוק החילוף: {{r}} × {{c}} שווה תמיד ל־{{c}} × {{r}}!",
-      "interactionType": "keypad_number",
-      "params": {
-        "r": {
-          "min": 3,
-          "max": 10
-        },
-        "c": {
-          "min": 3,
-          "max": 10
-        }
-      },
-      "answerExpr": "r * c",
-      "answerType": "number",
-      "hintsHe": [
-        "כפל הוא חיבור של {{r}} קבוצות שוות שבכל אחת {{c}}.",
-        "חשבו {{r}} × {{c}} (אפשר גם לספור בקפיצות של {{c}})."
-      ],
-      "summaryHe": "בסך הכול יש {{r * c}} עוגיות.",
-      "steps": [
-        {
-          "titleHe": "שלב 1 — מתרגמים לכפל",
-          "bodyHe": "יש {{r}} מגשים עם {{c}} עוגיות בכל אחד.",
-          "mathExprLtr": "{{r}} × {{c}}"
-        },
-        {
-          "titleHe": "שלב 2 — מחשבים את המכפלה",
-          "bodyHe": "מכפילים {{r}} ב־{{c}}.",
-          "mathExprLtr": "{{r}} × {{c}} = {{r * c}}"
-        }
-      ],
-      "misconceptions": [
-        {
-          "misconceptionId": "MUL_ADDED_INSTEAD",
-          "matchExpr": "submitted == r + c",
-          "feedbackHe": "חיברתם במקום לכפול! בכל קבוצה יש {{c}} פריטים."
-        },
-        {
-          "misconceptionId": "MUL_OFF_BY_ONE_GROUP",
-          "matchExpr": "abs(submitted - r * c) == c || abs(submitted - r * c) == r",
-          "feedbackHe": "פספסתם קבוצה אחת בכפל — בדקו את מספר הקבוצות שוב!"
-        }
-      ],
-      "visualKind": "area_model",
-      "visualExprs": {
-        "rows": "r",
-        "cols": "c"
-      }
-    },
-    {
-      "templateId": "daily.20261224.frac.add_sub_like.pizza_yael",
-      "skillId": "frac.add_sub_like",
-      "microLevels": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "promptHe": "יעל אכלה {{a}}/{{d}} מעוגה ואיתי אכל {{b}}/{{d}} מאותה עוגה. איזה חלק מהעוגה אכלו יחד?",
-      "mathExprLtr": "{{a}}/{{d}} + {{b}}/{{d}} = ?",
-      "mentalMathTipHe": "חלקי עוגה באותו גודל? שומרים על המכנה ומחברים רק את המונים!",
-      "interactionType": "keypad_fraction",
-      "params": {
-        "d": {
-          "choices": [
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ]
-        },
-        "a": {
-          "min": 1,
-          "max": 3
-        },
-        "b": {
-          "min": 1,
-          "max": 3
-        }
-      },
-      "constraints": [
-        "a + b < d"
-      ],
-      "answerExpr": "(a + b) / d",
-      "answerType": "fraction",
-      "hintsHe": [
-        "כשהמכנים שווים ({{d}}), המכנה נשאר זהה בתשובה.",
-        "חברו את המונים בלבד: {{a}} + {{b}}."
-      ],
-      "summaryHe": "יחד אכלו {{a + b}}/{{d}} מהעוגה.",
-      "steps": [
-        {
-          "titleHe": "שלב 1 — שומרים על המכנה",
-          "bodyHe": "שני השברים מחולקים ל־{{d}} חלקים שווים, לכן המכנה נשאר {{d}}."
-        },
-        {
-          "titleHe": "שלב 2 — מחברים מונים",
-          "bodyHe": "מחברים {{a}} ועוד {{b}}.",
-          "mathExprLtr": "{{a}}/{{d}} + {{b}}/{{d}} = {{a + b}}/{{d}}"
-        }
-      ],
-      "misconceptions": [
-        {
-          "misconceptionId": "FRAC_ADD_DENOMINATORS",
-          "matchExpr": "abs(submitted - (a + b) / (d * 2)) < 0.001",
-          "feedbackHe": "חיברתם גם את המכנים! בחיבור שברים עם מכנה זהה מחברים רק מונים."
-        }
-      ],
-      "visualKind": "fraction_bars",
-      "visualExprs": {
-        "n1": "a",
-        "d1": "d",
-        "n2": "b",
-        "d2": "d"
-      }
-    },
-    {
-      "templateId": "daily.20261224.geo.perim_area_rect.pool_area",
-      "skillId": "geo.perim_area_rect",
-      "microLevels": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "promptHe": "מדדו בריכה מלבנית שאורכה {{w}} מטרים ורוחבה {{h}} מטרים. מהו השטח שלה?",
-      "mentalMathTipHe": "היקף = גדר מסביב (חיבור), שטח = מרצפות בפנים (כפל).",
-      "interactionType": "keypad_number",
-      "params": {
-        "w": {
-          "min": 5,
-          "max": 13
-        },
-        "h": {
-          "min": 3,
-          "max": 8
-        }
-      },
-      "constraints": [
-        "w > h"
-      ],
-      "answerExpr": "w * h",
-      "answerType": "number",
-      "hintsHe": [
-        "שטח הוא מספר היחידות הריבועיות בתוך המלבן.",
-        "כופלים אורך ברוחב: {{w}} × {{h}}."
-      ],
-      "summaryHe": "השטח הוא {{w * h}}.",
-      "steps": [
-        {
-          "titleHe": "שלב 1 — מזהים אורך ורוחב",
-          "bodyHe": "האורך הוא {{w}} והרוחב הוא {{h}}."
-        },
-        {
-          "titleHe": "שלב 2 — כופלים",
-          "bodyHe": "מכפילים אורך ברוחב למציאת השטח.",
-          "mathExprLtr": "{{w}} × {{h}} = {{w * h}}"
-        }
-      ],
-      "misconceptions": [
-        {
-          "misconceptionId": "GEO_PERIMETER_AREA_SWAP",
-          "matchExpr": "submitted == 2 * (w + h) || submitted == w + h",
-          "feedbackHe": "חישבתם היקף במקום שטח! לשטח כופלים אורך ברוחב."
-        }
-      ],
-      "visualKind": "geometry_canvas",
-      "visualExprs": {
-        "shape": "rect",
-        "w": "w",
-        "h": "h",
-        "highlight": "area"
-      }
-    },
-    {
-      "templateId": "daily.20261224.meas.make_change.book_maya",
-      "skillId": "meas.make_change",
-      "microLevels": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "promptHe": "מאיה קנתה ספר הרפתקאות ב־{{price}} ₪ ושילמה בשטר של {{paid}} ₪. כמה שקלים עודף מגיעים?",
-      "promptNikudHe": "מָאיָה קָנְתָה סֵפֶר הַרְפַּתְקָאוֹת בְּ־{{price}} ₪ וְשִׁלְּמָה בִּשְׁטָר שֶׁל {{paid}} ₪. כַּמָּה שְׁקָלִים עֹדֶף מַגִּיעִים?",
-      "mathExprLtr": "{{paid}} - {{price}} = ?",
-      "mentalMathTipHe": "בדקו עודף בחיבור: מחיר + עודף = השטר ששילמתם!",
-      "interactionType": "keypad_number",
-      "params": {
-        "paid": {
-          "choices": [
-            20,
-            50
-          ]
-        },
-        "price": {
-          "min": 7,
-          "max": 18
-        }
-      },
-      "constraints": [
-        "paid > price"
-      ],
-      "answerExpr": "paid - price",
-      "answerType": "number",
-      "hintsHe": [
-        "כדי לחשב עודף, מחסרים את המחיר מן השטר ששולם.",
-        "חשבו {{paid}} פחות {{price}}."
-      ],
-      "summaryHe": "העודף שמגיע הוא {{paid - price}} ₪.",
-      "steps": [
-        {
-          "titleHe": "שלב 1 — בונים תרגיל עודף",
-          "bodyHe": "מחסרים את מחיר הקנייה מהשטר.",
-          "mathExprLtr": "{{paid}} - {{price}}"
-        },
-        {
-          "titleHe": "שלב 2 — מוצאים את ההפרש",
-          "bodyHe": "ההפרש הוא העודף בשקלים.",
-          "mathExprLtr": "{{paid}} - {{price}} = {{paid - price}}"
-        }
-      ],
-      "misconceptions": [
-        {
-          "misconceptionId": "CHANGE_ADD_INSTEAD_SUB",
-          "matchExpr": "submitted == paid + price",
-          "feedbackHe": "חיברתם במקום לחסר! העודף הוא מה שנשאר אחרי שמשלמים את המחיר."
-        }
-      ]
-    },
-    {
-      "templateId": "daily.20261224.logic.story_add_sub.markers_noa",
-      "skillId": "logic.story_add_sub",
-      "microLevels": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "promptHe": "לנועה היו {{start}} טושים. בבוקר נועה אספה עוד {{add}} טושים, ובצהריים נתנה לאיתי {{give}} טושים. כמה טושים יש לנועה בסוף היום?",
-      "promptNikudHe": "לְנוֹעָה הָיוּ {{start}} טוּשִׁים. בַּבֹּקֶר נוֹעָה אָסְפָה עוֹד {{add}} טוּשִׁים, וּבַצָּהֳרַיִם נָתְנָה לְאִיתַי {{give}} טוּשִׁים. כַּמָּה טוּשִׁים יֵשׁ לְנוֹעָה בְּסוֹף הַיּוֹם?",
-      "mentalMathTipHe": "בבעיה דו־שלבית מסמנים כל שלב בנפרד ולא מדלגים על אף נתון.",
-      "interactionType": "keypad_number",
-      "params": {
-        "start": {
-          "min": 14,
-          "max": 35
-        },
-        "add": {
-          "min": 6,
-          "max": 15
-        },
-        "give": {
-          "min": 4,
-          "max": 10
-        }
-      },
-      "constraints": [
-        "start + add - give > 5"
-      ],
-      "answerExpr": "start + add - give",
-      "answerType": "number",
-      "hintsHe": [
-        "פרקו לשני שלבים: קודם מחברים {{start}} + {{add}}.",
-        "מהתוצאה שקיבלתם ({{start + add}}), מחסרים {{give}}."
-      ],
-      "summaryHe": "בסוף היום יש לנועה {{start + add - give}} טושים.",
-      "steps": [
-        {
-          "titleHe": "שלב 1 — מוסיפים את מה שנאסף",
-          "bodyHe": "מחברים {{start}} ועוד {{add}}.",
-          "mathExprLtr": "{{start}} + {{add}} = {{start + add}}"
-        },
-        {
-          "titleHe": "שלב 2 — מחסרים את מה שניתן",
-          "bodyHe": "מחסרים {{give}} מתוך {{start + add}}.",
-          "mathExprLtr": "{{start + add}} - {{give}} = {{start + add - give}}"
-        }
-      ],
-      "misconceptions": [
-        {
-          "misconceptionId": "STORY_WRONG_OP",
-          "matchExpr": "submitted == start + add + give || submitted == start - add + give",
-          "feedbackHe": "בדקו כל פעולה בסיפור: כשמוסיפים מחברים, וכשנותנים מחסרים!"
-        }
-      ]
-    },
-    {
-      "templateId": "daily.20261224.data.mean_average.scores_stickers",
-      "skillId": "data.mean_average",
-      "microLevels": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "promptHe": "ב־3 ימים של פעילות אספו {{avg - spread}}, {{avg}} ו־{{avg + spread}} מדבקות. מהו הממוצע היומי?",
-      "mentalMathTipHe": "כשההפרשים משני הצדדים שווים, הממוצע הוא בדיוק הערך שבאמצע!",
-      "interactionType": "keypad_number",
-      "params": {
-        "avg": {
-          "min": 8,
-          "max": 20
-        },
-        "spread": {
-          "min": 2,
-          "max": 5
-        }
-      },
-      "answerExpr": "avg",
-      "answerType": "number",
-      "hintsHe": [
-        "חברו את שלושת המספרים יחד.",
-        "חלקו את הסכום הכולל במספר הימים (3)."
-      ],
-      "summaryHe": "הממוצע היומי הוא {{avg}} מדבקות.",
-      "steps": [
-        {
-          "titleHe": "שלב 1 — סוכמים את הנתונים",
-          "bodyHe": "מחברים את שלושת הערכים.",
-          "mathExprLtr": "{{avg - spread}} + {{avg}} + {{avg + spread}} = {{avg * 3}}"
-        },
-        {
-          "titleHe": "שלב 2 — מחלקים בכמות",
-          "bodyHe": "מחלקים את הסכום ב־3 ימים.",
-          "mathExprLtr": "{{avg * 3}} ÷ 3 = {{avg}}"
-        }
-      ],
-      "misconceptions": [
-        {
-          "misconceptionId": "MEAN_FORGOT_DIVIDE",
-          "matchExpr": "submitted == avg * 3",
-          "feedbackHe": "מצאתם את הסכום הכולל — אל תשכחו לחלק במספר הימים (3)!"
         }
       ]
     }
