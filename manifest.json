@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-26T09:28:19.187Z",
-  "expiresAt": "2027-06-24T09:28:19.187Z",
+  "generatedAt": "2026-12-27T09:51:24.023Z",
+  "expiresAt": "2027-06-25T09:51:24.023Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -16,15 +16,15 @@
     },
     {
       "packId": "pack.ai.daily",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "discipline": "all",
       "minEngineVersion": "1.0.0",
-      "sizeBytes": 35308,
-      "sha256": "a42ab802302c261784851920a521a980546d2e56af0d3ed870df02926d71b2af",
-      "ed25519SigBase64": "7DuHtxEbKT6fbFeVVvnX1Ho5v7jOnPxB6UWH2GgPxoOfGbrkNw6RksxyjyykPZHFF9CAhwiGG1MsPOkXRmKgDA==",
+      "sizeBytes": 34697,
+      "sha256": "623049367fadac27afbfd1fb275a0896ba1fbfe04d2a7b00b5b3baa47f16f510",
+      "ed25519SigBase64": "KmmnKKJaJuMvtuG0L7UiyQQXT4c4FjEU96kfLkfKYcJ4z+66ZH73S1JR8HJ+sE77iJt0EP70sm+VeY3wmkRDDA==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.ai.daily.json",
-      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-26 בנושא משחקי קופסה, פאזלים וחידות"
+      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-27 בנושא אמנות, ציור, צבעים ויצירה"
     }
   ],
-  "manifestSigBase64": "vkl83XdBAC0Hu+1l3FB9JczUC6rGeTiL3ZJ3bBJhzZIhzKX3ZlF0qqZ9+VZMdirW+IGATFxRtF+hmlucsVkSCQ=="
+  "manifestSigBase64": "lQKtR6tN+1NgJGLOJE9sRU3E6ZrjRW/1/dAyVmwhxnh0qxLIdgaeQTqz5QzgDnC7VledpPC8dEqwIEKJGrWrBQ=="
 }
