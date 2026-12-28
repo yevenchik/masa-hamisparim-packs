@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-27T09:51:24.023Z",
-  "expiresAt": "2027-06-25T09:51:24.023Z",
+  "generatedAt": "2026-12-28T10:54:57.646Z",
+  "expiresAt": "2027-06-26T10:54:57.646Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -16,15 +16,15 @@
     },
     {
       "packId": "pack.ai.daily",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "discipline": "all",
       "minEngineVersion": "1.0.0",
-      "sizeBytes": 34697,
-      "sha256": "623049367fadac27afbfd1fb275a0896ba1fbfe04d2a7b00b5b3baa47f16f510",
-      "ed25519SigBase64": "KmmnKKJaJuMvtuG0L7UiyQQXT4c4FjEU96kfLkfKYcJ4z+66ZH73S1JR8HJ+sE77iJt0EP70sm+VeY3wmkRDDA==",
+      "sizeBytes": 35314,
+      "sha256": "a3100f76de605c153f1697ffd11190abb26faa702fe63bd799320b64ab8b3da4",
+      "ed25519SigBase64": "0lIlsuHKNMRq+duB8zEeBI7oNm+WARJuEaXt72gEc2IcbgO3IybnGLksOTtH+ZzxgmXxvYCuGbMoy9RsnncCAA==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.ai.daily.json",
-      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-27 בנושא אמנות, ציור, צבעים ויצירה"
+      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-28 בנושא רכבות, אוטובוסים וטיול בעיר"
     }
   ],
-  "manifestSigBase64": "lQKtR6tN+1NgJGLOJE9sRU3E6ZrjRW/1/dAyVmwhxnh0qxLIdgaeQTqz5QzgDnC7VledpPC8dEqwIEKJGrWrBQ=="
+  "manifestSigBase64": "U25SGvonFgH43Zsnc6tbKgKm+bEqp8N7OqUt3LiwzpRqg5NxRPNgXsFAjF5weBKjFRugwfz6YDrBgayEWaQEDw=="
 }
