@@ -1,30 +1,30 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-29T10:28:59.842Z",
-  "expiresAt": "2027-06-27T10:28:59.842Z",
+  "generatedAt": "2026-12-29T14:22:39.120Z",
+  "expiresAt": "2027-06-27T14:22:39.120Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "discipline": "all",
       "minEngineVersion": "1.0.0",
-      "sizeBytes": 37602,
-      "sha256": "c033d023ecccdfb6cc2309c24247592d31efb3b5edf25a184b1353fc16f06937",
-      "ed25519SigBase64": "a0oshLdO1Aqx7GMouj0U1osi9kEmFupbOTSQBxv14k+gMro7cDqSec8Ni02c3Woih8plRG08i3zVgDRHmDE5Cw==",
+      "sizeBytes": 37644,
+      "sha256": "89e06d97ff0618233284de5a0b4e6a2c40c665916e909ac36b82816b83f1c05b",
+      "ed25519SigBase64": "LQRcjo9SSYjK6QEa2qvV5ot1XVfi58PGIdJcu4T+f8lVL/rdc29Mi/PXO+d25HVw0WGRmJYqjcbbCxXYkL3hCw==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.core.v1.json",
-      "changelogHe": "חבילת בסיס מורחבת עם 19 שאלות פרמטריות מגוונות בכל 7 האיים, ניסוח ספרי לימוד ישראלי וניקוד מלא למוקדמות"
+      "changelogHe": "חבילת בסיס מורחבת עם 19 שאלות פרמטריות מגוונות בכל 7 האיים, ניסוח ספרי לימוד ישראלי וניקוד מלא לשלבים המוקדמים"
     },
     {
       "packId": "pack.ai.daily",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "discipline": "all",
       "minEngineVersion": "1.0.0",
-      "sizeBytes": 36178,
-      "sha256": "6e7e7bcf5ec81fc98df3f49437cff4c3dcf8bf02de7550d0b3793b53ae2a855e",
-      "ed25519SigBase64": "y8R3LS9ePYLPfsnxxwPfG7OA8SYYjUEGiKP5kfIfUTg+MNY9wvGoU3wRZ3jplFDJnrMao/gPT14gjICt3omFAA==",
+      "sizeBytes": 18463,
+      "sha256": "1f32dca0409788b55a8c48a6688c81ddc26b3b1bb80a8c20591c1c97cf57a4b6",
+      "ed25519SigBase64": "01SRo+vA9ppGU3RkdkCxffjGOua6mSoPpEh5MRT0+APZ2JKaueBBj0yYPMfuYuXTPzXGKI2UzugzUASZ0sSGDw==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.ai.daily.json",
       "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-29 בנושא ניסויי מדע, מים ואנרגיה ירוקה"
     }
   ],
-  "manifestSigBase64": "fe/17APIIZhzcSUFG7aRe34wO+HqxzBau/qbDxdxQ+9xb2JLowlFHvdKDElMrPN4I6k3V0YSk7Z7jJGTIroGBA=="
+  "manifestSigBase64": "Yz5O3N+oNOCpDxETYgBYgyOtBgDtbMG/1PVYQT/BGmzjtrvh2zm1Hy1I9mVQELzvQe/O5jsf4STm5D+NovbACA=="
 }

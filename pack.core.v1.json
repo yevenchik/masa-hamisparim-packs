@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "packId": "pack.core.adventures",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "discipline": "all",
   "minEngineVersion": "1.0.0",
   "titleHe": "חבילת ההרפתקאות הפרמטרית",
-  "changelogHe": "חבילת בסיס מורחבת עם 19 שאלות פרמטריות מגוונות בכל 7 האיים, ניסוח ספרי לימוד ישראלי וניקוד מלא למוקדמות",
+  "changelogHe": "חבילת בסיס מורחבת עם 19 שאלות פרמטריות מגוונות בכל 7 האיים, ניסוח ספרי לימוד ישראלי וניקוד מלא לשלבים המוקדמים",
   "templates": [
     {
       "templateId": "pack.core.arith.stickers_cross10",
@@ -17,8 +17,8 @@
         "b": { "min": 3, "max": 9 }
       },
       "constraints": ["a + b > 10", "a + b <= 18"],
-      "promptHe": "לנועה יש {{a}} מדבקות כוכב, וחברה נתנה לה עוד {{b}} מדבקות. כמה מדבקות יש לנועה עכשיו? (השלימו קודם ל־10!)",
-      "promptNikudHe": "לְנוֹעָה יֵשׁ {{a}} מַדְבֵּקוֹת כּוֹכָב, וַחֲבֵרָה נָתְנָה לָהּ עוֹד {{b}} מַדְבֵּקוֹת. כַּמָּה מַדְבֵּקוֹת יֵשׁ לְנוֹעָה עַכְשָׁו? (הַשְׁלִימוּ קֹדֶם לְ־10!)",
+      "promptHe": "לנועה יש {{a}} מדבקות כוכב, וחברה נתנה לה עוד {{b}} מדבקות. כמה מדבקות יש לה עכשיו? (השלימו קודם ל־10)",
+      "promptNikudHe": "לְנוֹעָה יֵשׁ {{a}} מַדְבֵּקוֹת כּוֹכָב, וַחֲבֵרָה נָתְנָה לָהּ עוֹד {{b}} מַדְבֵּקוֹת. כַּמָּה מַדְבֵּקוֹת יֵשׁ לָהּ עַכְשָׁו? (הַשְׁלִימוּ קֹדֶם לְ־10)",
       "mathExprLtr": "{{a}} + {{b}} = ?",
       "answerExpr": "a + b",
       "answerType": "number",
@@ -32,12 +32,12 @@
       "steps": [
         {
           "titleHe": "שלב 1 — משלימים ל־10",
-          "bodyHe": "ל־{{a}} חסרים {{10 - a}} כדי להגיע ל־10.",
+          "bodyHe": "כדי להגיע מ־{{a}} ל־10 מוסיפים {{10 - a}}.",
           "mathExprLtr": "{{a}} + {{10 - a}} = 10"
         },
         {
           "titleHe": "שלב 2 — מוסיפים את מה שנשאר",
-          "bodyHe": "מתוך {{b}} לקחנו {{10 - a}}, ולכן נשארו {{b - (10 - a)}}.",
+          "bodyHe": "מתוך {{b}} לקחנו {{10 - a}}, ונותרה יתרה של {{b - (10 - a)}}.",
           "mathExprLtr": "{{b}} - {{10 - a}} = {{b - (10 - a)}}"
         },
         {
@@ -50,7 +50,7 @@
         {
           "misconceptionId": "ADD_OFF_BY_ONE_COUNT",
           "matchExpr": "abs(submitted - (a + b)) == 1",
-          "feedbackHe": "קרוב מאוד! כנראה התחלנו לספור מהמספר {{a}} עצמו במקום מהמספר הבא."
+          "feedbackHe": "קרוב מאוד! אולי התחלתם לספור מהמספר {{a}} עצמו במקום מהמספר הבא."
         }
       ],
       "mentalMathTipHe": "טריק ההשלמה ל־10 הופך כל חיבור עם המרה לחיבור קל עם עשרת שלמה!"
@@ -62,8 +62,8 @@
       "interactionType": "keypad_number",
       "params": {
         "aTens": { "min": 4, "max": 8 },
-        "aOnes": { "min": 1, "max": 5 },
-        "bTens": { "min": 1, "max": 3 },
+        "aOnes": { "min": 2, "max": 5 },
+        "bTens": { "min": 2, "max": 3 },
         "bOnes": { "min": 6, "max": 9 }
       },
       "constraints": ["aTens > bTens", "bOnes > aOnes"],
@@ -220,7 +220,7 @@
           "feedbackHe": "שימו לב! חיברתם {{rows}} + {{cols}} במקום לכפול. יש {{rows}} שורות שבכל אחת מהן {{cols}} קוביות!"
         }
       ],
-      "mentalMathTipHe": "כפל הוא חילופי: {{rows}} × {{cols}} שווה בדיוק ל־{{cols}} × {{rows}}!"
+      "mentalMathTipHe": "בכפל מתקיים חוק החילוף: {{rows}} × {{cols}} שווה בדיוק ל־{{cols}} × {{rows}}!"
     },
     {
       "templateId": "pack.core.num.marbles_place_value",
@@ -229,7 +229,7 @@
       "interactionType": "keypad_number",
       "params": {
         "t": { "min": 2, "max": 8 },
-        "o": { "min": 1, "max": 9 }
+        "o": { "min": 2, "max": 9 }
       },
       "constraints": ["t != o"],
       "promptHe": "בתיבה יש {{t}} שקיות שבכל אחת מהן 10 גולות, ועוד {{o}} גולות בודדות. כמה גולות יש בסך הכול?",
@@ -276,7 +276,7 @@
         "start": { "min": 2, "max": 6 },
         "drop": { "min": 5, "max": 10 }
       },
-      "constraints": ["drop > start"],
+      "constraints": ["drop > start", "drop - start >= 2"],
       "promptHe": "בבוקר נמדדו בחרמון {{start}} מעלות. בערב הטמפרטורה ירדה ב־{{drop}} מעלות. מהי הטמפרטורה בערב?",
       "answerExpr": "start - drop",
       "answerType": "number",
@@ -321,7 +321,7 @@
       "answerType": "number",
       "hintsHe": [
         "בכפל של מספר שלם ב־10 מוסיפים אפס אחד בסוף, ובכפל ב־100 מוסיפים שני אפסים.",
-        "חשבו כמה ספרות זז המספר {{n}} שמאלה."
+        "חשבו כמה מקומות זזה כל ספרה של {{n}} שמאלה."
       ],
       "summaryHe": "ב־{{factor}} ארגזים יש {{n * factor}} ספרים.",
       "steps": [
@@ -461,7 +461,7 @@
           "feedbackHe": "שימו לב: השאלה מבקשת את הכמות מתוך 100, ולא שבר עשרוני."
         }
       ],
-      "mentalMathTipHe": "אחוז = 'על מאה' (למשל 25% = רבע = 25 מתוך 100)."
+      "mentalMathTipHe": "אחוז = 'מתוך מאה' (למשל 25% = רבע = 25 מתוך 100)."
     },
     {
       "templateId": "pack.core.geo.kites_triangle_area",
@@ -472,7 +472,7 @@
         "base": { "choices": [6, 8, 10, 12, 14] },
         "height": { "choices": [4, 5, 6, 8, 10] }
       },
-      "promptHe": "מפרש בצורת משולש הוא בעל בסיס של {{base}} מטרים וגובה של {{height}} מטרים. מהו שטח המפרש (במ\"ר)?",
+      "promptHe": "למפרש בצורת משולש יש בסיס של {{base}} מטרים וגובה של {{height}} מטרים. מהו שטח המפרש (במ\"ר)?",
       "answerExpr": "(base * height) / 2",
       "answerType": "number",
       "hintsHe": [
@@ -551,9 +551,9 @@
       "microLevels": [1, 2, 3],
       "interactionType": "keypad_number",
       "params": {
-        "tens": { "min": 1, "max": 4 },
-        "fives": { "min": 1, "max": 3 },
-        "ones": { "min": 1, "max": 4 }
+        "tens": { "min": 2, "max": 4 },
+        "fives": { "min": 2, "max": 3 },
+        "ones": { "min": 2, "max": 4 }
       },
       "promptHe": "בארנק יש {{tens}} מטבעות של 10 ₪, {{fives}} מטבעות של 5 ₪ ו־{{ones}} מטבעות של 1 ₪. כמה שקלים יש בארנק?",
       "promptNikudHe": "בָּאַרְנָק יֵשׁ {{tens}} מַטְבְּעוֹת שֶׁל 10 ₪, {{fives}} מַטְבְּעוֹת שֶׁל 5 ₪ וְ־{{ones}} מַטְבְּעוֹת שֶׁל 1 ₪. כַּמָּה שְׁקָלִים יֵשׁ בָּאַרְנָק?",
@@ -566,8 +566,8 @@
       "summaryHe": "בארנק יש {{tens * 10 + fives * 5 + ones}} ₪.",
       "steps": [
         {
-          "titleHe": "שלב 1 — שווי העשיריות והחמישיות",
-          "bodyHe": "{{tens}}×10 = {{tens * 10}} ₪ ו־{{fives}}×5 = {{fives * 5}} ₪.",
+          "titleHe": "שלב 1 — שווי מטבעות ה־10 ₪ וה־5 ₪",
+          "bodyHe": "{{tens}} × 10 = {{tens * 10}} ₪ ו־{{fives}} × 5 = {{fives * 5}} ₪.",
           "mathExprLtr": "{{tens * 10}} + {{fives * 5}} = {{tens * 10 + fives * 5}}"
         },
         {
@@ -595,8 +595,8 @@
         "price": { "min": 6, "max": 18 }
       },
       "constraints": ["paid > price"],
-      "promptHe": "שילמו בשטר של {{paid}} ₪ על חטיף ומשחק שעולים יחד {{price}} ₪. כמה שקלים עודף מגיעים?",
-      "promptNikudHe": "שִׁלְּמוּ בִּשְׁטָר שֶׁל {{paid}} ₪ עַל חָטִיף וּמִשְׂחָק שֶׁעוֹלִים יַחַד {{price}} ₪. כַּמָּה שְׁקָלִים עֹדֶף מַגִּיעִים?",
+      "promptHe": "יואב שילם בשטר של {{paid}} ₪ על חטיף ומשחק שעולים יחד {{price}} ₪. כמה שקלים עודף מגיעים לו?",
+      "promptNikudHe": "יוֹאָב שִׁלֵּם בִּשְׁטָר שֶׁל {{paid}} ₪ עַל חָטִיף וּמִשְׂחָק שֶׁעוֹלִים יַחַד {{price}} ₪. כַּמָּה שְׁקָלִים עֹדֶף מַגִּיעִים לוֹ?",
       "answerExpr": "paid - price",
       "answerType": "number",
       "hintsHe": [
@@ -607,7 +607,7 @@
       "steps": [
         {
           "titleHe": "שלב 1 — כותבים תרגיל חיסור",
-          "bodyHe": "מחסרים את המחיר מן השטר ששולם.",
+          "bodyHe": "מחסרים את המחיר מסכום השטר ששולם.",
           "mathExprLtr": "{{paid}} - {{price}}"
         },
         {
@@ -645,7 +645,7 @@
       "steps": [
         {
           "titleHe": "שלב 1 — מזהים פעולת כפל",
-          "bodyHe": "כשכתוב 'פי {{mult}} יותר', כופלים פי {{mult}}.",
+          "bodyHe": "כשכתוב 'פי {{mult}} יותר', כופלים ב־{{mult}}.",
           "mathExprLtr": "{{base}} × {{mult}}"
         },
         {
@@ -661,7 +661,7 @@
           "feedbackHe": "הוספתם {{mult}} במקום לכפול ב־{{mult}}! 'עוד' = חיבור, 'פי' = כפל."
         }
       ],
-      "mentalMathTipHe": "סמנו מילות מפתח בבעיה: 'עוד' → חיבור, 'פי' → כפל!"
+      "mentalMathTipHe": "סמנו מילות מפתח בבעיה: 'עוד' ← חיבור, 'פי' ← כפל!"
     },
     {
       "templateId": "pack.core.logic.skip_count_seq",
@@ -672,8 +672,9 @@
         "start": { "min": 2, "max": 12 },
         "diff": { "min": 3, "max": 8 }
       },
-      "promptHe": "מצאו את המספר הבא בסדרה: {{start}}, {{start + diff}}, {{start + 2 * diff}}, {{start + 3 * diff}}, ?",
-      "promptNikudHe": "מִצְאוּ אֶת הַמִּסְפָּר הַבָּא בַּסִּדְרָה: {{start}}, {{start + diff}}, {{start + 2 * diff}}, {{start + 3 * diff}}, ?",
+      "promptHe": "מצאו את המספר הבא בסדרה:",
+      "promptNikudHe": "מִצְאוּ אֶת הַמִּסְפָּר הַבָּא בַּסִּדְרָה:",
+      "mathExprLtr": "{{start}}, {{start + diff}}, {{start + 2 * diff}}, {{start + 3 * diff}}, ?",
       "answerExpr": "start + 4 * diff",
       "answerType": "number",
       "hintsHe": [
@@ -773,7 +774,7 @@
         {
           "misconceptionId": "STAT_RANGE_MEAN_SWAP",
           "matchExpr": "submitted == mid1",
-          "feedbackHe": "מצאתם את השכיח (הערך שחוזר פעמיים) במקום הטווח! טווח = הכי גדול פחות הכי קטן."
+          "feedbackHe": "מצאתם את השכיח (הערך שחוזר פעמיים) במקום את הטווח! טווח = הכי גדול פחות הכי קטן."
         }
       ],
       "mentalMathTipHe": "טווח = קצה עליון פחות קצה תחתון!"
