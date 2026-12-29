@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-29T05:39:05.223Z",
-  "expiresAt": "2027-06-27T05:39:05.223Z",
+  "generatedAt": "2026-12-29T10:28:59.842Z",
+  "expiresAt": "2027-06-27T10:28:59.842Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -16,15 +16,15 @@
     },
     {
       "packId": "pack.ai.daily",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "discipline": "all",
       "minEngineVersion": "1.0.0",
-      "sizeBytes": 35314,
-      "sha256": "a3100f76de605c153f1697ffd11190abb26faa702fe63bd799320b64ab8b3da4",
-      "ed25519SigBase64": "0lIlsuHKNMRq+duB8zEeBI7oNm+WARJuEaXt72gEc2IcbgO3IybnGLksOTtH+ZzxgmXxvYCuGbMoy9RsnncCAA==",
+      "sizeBytes": 36178,
+      "sha256": "6e7e7bcf5ec81fc98df3f49437cff4c3dcf8bf02de7550d0b3793b53ae2a855e",
+      "ed25519SigBase64": "y8R3LS9ePYLPfsnxxwPfG7OA8SYYjUEGiKP5kfIfUTg+MNY9wvGoU3wRZ3jplFDJnrMao/gPT14gjICt3omFAA==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.ai.daily.json",
-      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-28 בנושא רכבות, אוטובוסים וטיול בעיר"
+      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-29 בנושא ניסויי מדע, מים ואנרגיה ירוקה"
     }
   ],
-  "manifestSigBase64": "UKBXE+eRa48RFlvI/eD0SJqv8VBOOewWphtTO2loppA1jSLGam0vBW2BSKdhricOOe7bioPmgwze3b1Szwz9Aw=="
+  "manifestSigBase64": "fe/17APIIZhzcSUFG7aRe34wO+HqxzBau/qbDxdxQ+9xb2JLowlFHvdKDElMrPN4I6k3V0YSk7Z7jJGTIroGBA=="
 }
