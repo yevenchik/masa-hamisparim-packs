@@ -1,15 +1,15 @@
 {
   "manifestVersion": 2,
-  "generatedAt": "2026-12-24T06:07:53.305Z",
-  "expiresAt": "2027-12-24T06:07:53.305Z",
+  "generatedAt": "2026-12-29T01:37:24.151Z",
+  "expiresAt": "2027-12-29T01:37:24.151Z",
   "voicePacks": [
     {
       "packId": "voicepack.he.bluev3-studio",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "engine": "bluev3_flow",
       "tier": "studio",
-      "displayNameHe": "אולפן 44.1 kHz — 6 קולות מלווים (אופליין)",
-      "descriptionHe": "איכות אולפן צלולה ב־44.1 kHz עם קול ייחודי לכל מלווה (שועל, ינשוף, רובוט, חתול) ועברית מתמטית מדויקת",
+      "displayNameHe": "אולפן ישראלי 44.1 kHz — 6 קולות מקומיים (אופליין)",
+      "descriptionHe": "6 קולות ישראליים טבעיים (CC BY 4.0) ב־44.1 kHz עם הגייה מתמטית מדויקת (MathIpaLexicon v3) לכל מלווה",
       "minEngineVersion": "1.0.0",
       "minRamMb": 5120,
       "sampleRateHz": 44100,
@@ -49,38 +49,38 @@
           "gender": "male"
         }
       ],
-      "archiveSizeBytes": 187931819,
-      "installedSizeBytes": 219358231,
-      "sha256": "e2723bbca82c374c10c6db5e4845fcabf6faf5633509d369aa71ed67e7b19a6d",
-      "ed25519SigOfSha256Base64": "NaBLaHB7msBoV9dGCrz/w7u3LspgUjO7maN2HBjmqbQgtgVMgdBE1MqGcdSKymXPDqFDL0FrjfLTG9MBM3jwBQ==",
-      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-1.0.0/part-00.bin",
+      "archiveSizeBytes": 187451886,
+      "installedSizeBytes": 218361082,
+      "sha256": "aa548bd045a22bbe99f97b5fd48547a75c32638d7e97cbf940c5cca864327abe",
+      "ed25519SigOfSha256Base64": "Q9auneRm/XsuEDIvvRcyhFGWz2bHNuWKdW72OK5gpoGUhD8cld7hJ9K3ah8v9gYhjgP5/0W7cp8VWRpHaI/uCQ==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-2.0.0/part-00.bin",
       "parts": [
         {
           "index": 0,
-          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-1.0.0/part-00.bin",
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-2.0.0/part-00.bin",
           "sizeBytes": 47185920,
-          "sha256": "0d0001cbec1512374490edaaf5811e72e2ffe67b4fc9e8bd85028d5c40e83c00"
+          "sha256": "2272cce6629f4a8829e904af7b53839e019a8ac05d7df3ee9ae5da553de4b02d"
         },
         {
           "index": 1,
-          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-1.0.0/part-01.bin",
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-2.0.0/part-01.bin",
           "sizeBytes": 47185920,
-          "sha256": "598c71032e091d23f2a18665f9ee20b9697f065d8fbdd98366fcfbef11f85f4c"
+          "sha256": "85ea1c13feb34391fd6b8d3722fa3674c5ac415d3ba6ef0e41bd43843b3c4591"
         },
         {
           "index": 2,
-          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-1.0.0/part-02.bin",
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-2.0.0/part-02.bin",
           "sizeBytes": 47185920,
-          "sha256": "c8ed065599af6f5849656937aa3b483a9f9c9a351664d85b9a776244c9fe016e"
+          "sha256": "2924e303cc631c06b1cd634883ede038cd968e13a1d692a79329ed6398aba4d5"
         },
         {
           "index": 3,
-          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-1.0.0/part-03.bin",
-          "sizeBytes": 46374059,
-          "sha256": "e8c7c9b56c71fd0fdab1769ba792e7f1ab0bf9c90ecca67ab7d6f2beb646f224"
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-2.0.0/part-03.bin",
+          "sizeBytes": 45894126,
+          "sha256": "951e2de89dc4ad9c022a266a7cebed67f36b74d7061ae4ca6c8cbc835071a1c2"
         }
       ],
-      "licenseSummary": "MIT / OpenRAIL-M / CC BY 4.0 (BlueTTS v3.0.1 + ReNikud v3)"
+      "licenseSummary": "MIT / OpenRAIL-M / CC BY 4.0 (BlueV3 + Native Israeli Voice Seeds + ReNikud v3)"
     },
     {
       "packId": "voicepack.he.piper-noa-fp32",
@@ -100,23 +100,23 @@
           "defaultForCompanion": "fox"
         }
       ],
-      "archiveSizeBytes": 88118652,
-      "installedSizeBytes": 97691975,
-      "sha256": "4fe0a36887553dad40b301377c36b2b5690fe9259dc0a4cb912c6b0d5f981264",
-      "ed25519SigOfSha256Base64": "nmD9bCdHIvgKeaN10fadzDZKE52SRhXsssKThEzgrtLDUeDIwKRrIEuj8YbDXeTsj/JORt71qBNwqPN+j822AA==",
+      "archiveSizeBytes": 88118794,
+      "installedSizeBytes": 97692966,
+      "sha256": "e0d36f7559a37aa1d50456b8480a00990022141d64e5d3a6043a0131434a2dfc",
+      "ed25519SigOfSha256Base64": "w0MLrmRKYaQ8JooZaJadLrJ1uY2GPTkvmkpiTObHnFN8ya9MYKZHDGkDUaNdkdgr6pGVs+CrlkXypTlnyHg7DA==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-fp32-2.0.0/part-00.bin",
       "parts": [
         {
           "index": 0,
           "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-fp32-2.0.0/part-00.bin",
           "sizeBytes": 47185920,
-          "sha256": "c282e7367a2749714d633c838bcfb337b1a829d3e15c4bff2d4a62398337e71c"
+          "sha256": "34846b762c9fd519dd11664a4a2c10eaa8eeb72ede020062ca60b975270cd5d8"
         },
         {
           "index": 1,
           "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-fp32-2.0.0/part-01.bin",
-          "sizeBytes": 40932732,
-          "sha256": "9eaef60ad02a992daa8bffbaa61da33e8514482e558984e000e646c556fd6dd9"
+          "sizeBytes": 40932874,
+          "sha256": "ff45b7221e63a5e3cb0bda48d1c73c10fa6bfa35590802fe1dd9e1eac772e9da"
         }
       ],
       "licenseSummary": "CC BY 4.0 (ReNikud v3 + Piper-he-noa FP32)"
@@ -138,14 +138,59 @@
           "defaultForCompanion": "fox"
         }
       ],
-      "archiveSizeBytes": 32641249,
-      "installedSizeBytes": 43732117,
-      "sha256": "5ec1d4367c2e3d867c4dddc12ec94f7173ef41349c1994b0d63b571a5321f915",
-      "ed25519SigOfSha256Base64": "YGHfl0Hn9/cKe35u3eXqIyPJP7GWpUR2fznFATtlm+SWsX/rBgrX4NaCI+Y/mdN3/X/cMoXpcPDvf2lTrtFZDw==",
+      "archiveSizeBytes": 32641241,
+      "installedSizeBytes": 43733108,
+      "sha256": "9a8913e056f1a25f8b302518c93c18df0c220a91bf3845529de4674a2c1aaa98",
+      "ed25519SigOfSha256Base64": "sVjLkwsGLfFC/Rj/h6h6hSnHqvlPOnbXDyJotG295RLzhOO75auoHZ9xSKs9GM3NupVaQVUpyilcDsDLucWaCQ==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-1.1.0.tar.gz",
       "licenseSummary": "CC BY 4.0 (ReNikud v3 + Piper-he-noa)",
       "tier": "compact"
+    },
+    {
+      "packId": "voicepack.he.bluev3-cloner",
+      "version": "1.0.0",
+      "engine": "bluev3_cloner",
+      "tier": "addon",
+      "requiresPackId": "voicepack.he.bluev3-studio",
+      "displayNameHe": "מנוע שכפול קול משפחתי (10 שניות, 100% מקומי)",
+      "descriptionHe": "מאפשר להקליט 10 שניות של אמא או אבא וליצור קול הקראה אישי שנשאר על המכשיר בלבד",
+      "minEngineVersion": "1.0.0",
+      "minRamMb": 5120,
+      "sampleRateHz": 44100,
+      "voices": [
+        {
+          "id": "noa",
+          "labelHe": "שכפול קול הורה",
+          "gender": "female"
+        }
+      ],
+      "archiveSizeBytes": 124324186,
+      "installedSizeBytes": 135735563,
+      "sha256": "b8d0c65f523d17d5c273fd0a136a51123d8f3f3205372047fc856b97ca2927cb",
+      "ed25519SigOfSha256Base64": "x64rPykrLqKDLkkjbzI410KUHO3HuFtHEvV0KAu1GRwY5Oq50mdpLmorjBva2I9cp0YlOBpbjiFQ4WbxNKgOBw==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-cloner-1.0.0/part-00.bin",
+      "parts": [
+        {
+          "index": 0,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-cloner-1.0.0/part-00.bin",
+          "sizeBytes": 47185920,
+          "sha256": "20e6af00ef0470d9075f1b64998b141af43e4aa9fe24854ffe753403ca905aab"
+        },
+        {
+          "index": 1,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-cloner-1.0.0/part-01.bin",
+          "sizeBytes": 47185920,
+          "sha256": "e09a173bcabe5100847ec2cb64c07995a7a0b8f937d53b403ad9bb75b6d0a399"
+        },
+        {
+          "index": 2,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-cloner-1.0.0/part-02.bin",
+          "sizeBytes": 29952346,
+          "sha256": "8c85a283a28d20ff11b1b2e001b190dc1d44d608276471253ba30ca1af72e1cf"
+        }
+      ],
+      "licenseSummary": "MIT (notmax123/BlueV3-onnx reference_encoder.onnx)"
     }
   ],
-  "manifestSigBase64": "hIF0Nyc5kpS6eDyOnckXmRdy5ILaZLd+ArzjOLdbIgVQ+2jz+TKGbdnc/dEeRbmnRvz/rCbtp4pWHxgcTtoSBA=="
+  "manifestSigBase64": "zN546j/rnn1dw1DEhIsMiYKunJt4nuJ1p/OSUo+cULxcGEufk9lksrJ1C0lusKVM9ZLG0YLdFJLxFPTxU2FgCA=="
 }

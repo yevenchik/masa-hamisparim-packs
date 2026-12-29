@@ -1,0 +1,252 @@
+{
+  "manifestVersion": 2,
+  "generatedAt": "2026-12-29T01:37:24.151Z",
+  "expiresAt": "2027-12-29T01:37:24.151Z",
+  "voicePacks": [
+    {
+      "packId": "voicepack.he.bluev3-studio",
+      "version": "2.0.0",
+      "engine": "bluev3_flow",
+      "tier": "studio",
+      "displayNameHe": "אולפן ישראלי 44.1 kHz — 6 קולות מקומיים (אופליין)",
+      "descriptionHe": "6 קולות ישראליים טבעיים (CC BY 4.0) ב־44.1 kHz עם הגייה מתמטית מדויקת (MathIpaLexicon v3) לכל מלווה",
+      "minEngineVersion": "1.0.0",
+      "minRamMb": 5120,
+      "sampleRateHz": 44100,
+      "voices": [
+        {
+          "id": "noa",
+          "labelHe": "נועה",
+          "gender": "female",
+          "defaultForCompanion": "fox"
+        },
+        {
+          "id": "tamar",
+          "labelHe": "תמר",
+          "gender": "female",
+          "defaultForCompanion": "owl"
+        },
+        {
+          "id": "ariel",
+          "labelHe": "אריאל",
+          "gender": "male",
+          "defaultForCompanion": "robot"
+        },
+        {
+          "id": "shira",
+          "labelHe": "שירה",
+          "gender": "female",
+          "defaultForCompanion": "cat"
+        },
+        {
+          "id": "maya",
+          "labelHe": "מאיה",
+          "gender": "female"
+        },
+        {
+          "id": "daniel",
+          "labelHe": "דניאל",
+          "gender": "male"
+        }
+      ],
+      "archiveSizeBytes": 187451886,
+      "installedSizeBytes": 218361082,
+      "sha256": "aa548bd045a22bbe99f97b5fd48547a75c32638d7e97cbf940c5cca864327abe",
+      "ed25519SigOfSha256Base64": "Q9auneRm/XsuEDIvvRcyhFGWz2bHNuWKdW72OK5gpoGUhD8cld7hJ9K3ah8v9gYhjgP5/0W7cp8VWRpHaI/uCQ==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-2.0.0/part-00.bin",
+      "parts": [
+        {
+          "index": 0,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-2.0.0/part-00.bin",
+          "sizeBytes": 47185920,
+          "sha256": "2272cce6629f4a8829e904af7b53839e019a8ac05d7df3ee9ae5da553de4b02d"
+        },
+        {
+          "index": 1,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-2.0.0/part-01.bin",
+          "sizeBytes": 47185920,
+          "sha256": "85ea1c13feb34391fd6b8d3722fa3674c5ac415d3ba6ef0e41bd43843b3c4591"
+        },
+        {
+          "index": 2,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-2.0.0/part-02.bin",
+          "sizeBytes": 47185920,
+          "sha256": "2924e303cc631c06b1cd634883ede038cd968e13a1d692a79329ed6398aba4d5"
+        },
+        {
+          "index": 3,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-studio-2.0.0/part-03.bin",
+          "sizeBytes": 45894126,
+          "sha256": "951e2de89dc4ad9c022a266a7cebed67f36b74d7061ae4ca6c8cbc835071a1c2"
+        }
+      ],
+      "licenseSummary": "MIT / OpenRAIL-M / CC BY 4.0 (BlueV3 + Native Israeli Voice Seeds + ReNikud v3)"
+    },
+    {
+      "packId": "voicepack.he.piper-noa-fp32",
+      "version": "2.0.0",
+      "engine": "piper_vits",
+      "tier": "balanced",
+      "displayNameHe": "נועה HD (FP32) — קול עברי מאוזן (אופליין)",
+      "descriptionHe": "קול עברי נקי ללא רעשי דחיסה עם הגייה מתמטית מדויקת, מתאים לכל טאבלט ומחשב",
+      "minEngineVersion": "1.0.0",
+      "minRamMb": 2048,
+      "sampleRateHz": 22050,
+      "voices": [
+        {
+          "id": "noa",
+          "labelHe": "נועה",
+          "gender": "female",
+          "defaultForCompanion": "fox"
+        }
+      ],
+      "archiveSizeBytes": 88118794,
+      "installedSizeBytes": 97692966,
+      "sha256": "e0d36f7559a37aa1d50456b8480a00990022141d64e5d3a6043a0131434a2dfc",
+      "ed25519SigOfSha256Base64": "w0MLrmRKYaQ8JooZaJadLrJ1uY2GPTkvmkpiTObHnFN8ya9MYKZHDGkDUaNdkdgr6pGVs+CrlkXypTlnyHg7DA==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-fp32-2.0.0/part-00.bin",
+      "parts": [
+        {
+          "index": 0,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-fp32-2.0.0/part-00.bin",
+          "sizeBytes": 47185920,
+          "sha256": "34846b762c9fd519dd11664a4a2c10eaa8eeb72ede020062ca60b975270cd5d8"
+        },
+        {
+          "index": 1,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-fp32-2.0.0/part-01.bin",
+          "sizeBytes": 40932874,
+          "sha256": "ff45b7221e63a5e3cb0bda48d1c73c10fa6bfa35590802fe1dd9e1eac772e9da"
+        }
+      ],
+      "licenseSummary": "CC BY 4.0 (ReNikud v3 + Piper-he-noa FP32)"
+    },
+    {
+      "packId": "voicepack.he.piper-noa",
+      "version": "1.1.0",
+      "engine": "piper_vits",
+      "displayNameHe": "נועה (חבילה קלה 31 MB) — קול עברי אופליין",
+      "descriptionHe": "חבילה קומפקטית ומהירה במיוחד לטאבלטים עם זיכרון מוגבל",
+      "minEngineVersion": "1.0.0",
+      "minRamMb": 1024,
+      "sampleRateHz": 22050,
+      "voices": [
+        {
+          "id": "noa",
+          "labelHe": "נועה",
+          "gender": "female",
+          "defaultForCompanion": "fox"
+        }
+      ],
+      "archiveSizeBytes": 32641241,
+      "installedSizeBytes": 43733108,
+      "sha256": "9a8913e056f1a25f8b302518c93c18df0c220a91bf3845529de4674a2c1aaa98",
+      "ed25519SigOfSha256Base64": "sVjLkwsGLfFC/Rj/h6h6hSnHqvlPOnbXDyJotG295RLzhOO75auoHZ9xSKs9GM3NupVaQVUpyilcDsDLucWaCQ==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.piper-noa-1.1.0.tar.gz",
+      "licenseSummary": "CC BY 4.0 (ReNikud v3 + Piper-he-noa)",
+      "tier": "compact"
+    },
+    {
+      "packId": "voicepack.he.bluev3-cloner",
+      "version": "1.0.0",
+      "engine": "bluev3_cloner",
+      "tier": "addon",
+      "requiresPackId": "voicepack.he.bluev3-studio",
+      "displayNameHe": "מנוע שכפול קול משפחתי (10 שניות, 100% מקומי)",
+      "descriptionHe": "מאפשר להקליט 10 שניות של אמא או אבא וליצור קול הקראה אישי שנשאר על המכשיר בלבד",
+      "minEngineVersion": "1.0.0",
+      "minRamMb": 5120,
+      "sampleRateHz": 44100,
+      "voices": [
+        {
+          "id": "noa",
+          "labelHe": "שכפול קול הורה",
+          "gender": "female"
+        }
+      ],
+      "archiveSizeBytes": 124324186,
+      "installedSizeBytes": 135735563,
+      "sha256": "b8d0c65f523d17d5c273fd0a136a51123d8f3f3205372047fc856b97ca2927cb",
+      "ed25519SigOfSha256Base64": "x64rPykrLqKDLkkjbzI410KUHO3HuFtHEvV0KAu1GRwY5Oq50mdpLmorjBva2I9cp0YlOBpbjiFQ4WbxNKgOBw==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-cloner-1.0.0/part-00.bin",
+      "parts": [
+        {
+          "index": 0,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-cloner-1.0.0/part-00.bin",
+          "sizeBytes": 47185920,
+          "sha256": "20e6af00ef0470d9075f1b64998b141af43e4aa9fe24854ffe753403ca905aab"
+        },
+        {
+          "index": 1,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-cloner-1.0.0/part-01.bin",
+          "sizeBytes": 47185920,
+          "sha256": "e09a173bcabe5100847ec2cb64c07995a7a0b8f937d53b403ad9bb75b6d0a399"
+        },
+        {
+          "index": 2,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.bluev3-cloner-1.0.0/part-02.bin",
+          "sizeBytes": 29952346,
+          "sha256": "8c85a283a28d20ff11b1b2e001b190dc1d44d608276471253ba30ca1af72e1cf"
+        }
+      ],
+      "licenseSummary": "MIT (notmax123/BlueV3-onnx reference_encoder.onnx)"
+    },
+    {
+      "packId": "voicepack.he.hebnikud-v8",
+      "version": "1.0.0",
+      "engine": "hebnikud_g2p",
+      "tier": "addon",
+      "displayNameHe": "HebNikud v8 Pro — דיוק ניקוד והגייה לפי מגדר (99.3%)",
+      "descriptionHe": "מנוע ניקוד והגייה מתקדם מותאם למגדר הדובר והמאזין. מומלץ למכשירים עם 6 GB זיכרון ומעלה או Windows",
+      "minEngineVersion": "1.0.0",
+      "minRamMb": 5632,
+      "sampleRateHz": 44100,
+      "voices": [
+        {
+          "id": "noa",
+          "labelHe": "ניקוד והגייה v8",
+          "gender": "female"
+        }
+      ],
+      "archiveSizeBytes": 226171831,
+      "installedSizeBytes": 311712265,
+      "sha256": "ecbcfd4d9ec84edfca4af7cc65889a1ce76478a03725bb20e9cc2e28e291dea5",
+      "ed25519SigOfSha256Base64": "iC0hcRJGnw+R2yMCAbmO1eOav1IZMOHYmKEzg8fB7leashovj/XkPBgKgw0bn0TVouTXZ524JXTwkl0rB+8hCA==",
+      "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.hebnikud-v8-1.0.0/part-00.bin",
+      "parts": [
+        {
+          "index": 0,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.hebnikud-v8-1.0.0/part-00.bin",
+          "sizeBytes": 47185920,
+          "sha256": "bc993ddec9ec9a5416bc07058abfd59bbb609f24f3ae5ba6880b12345aebf357"
+        },
+        {
+          "index": 1,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.hebnikud-v8-1.0.0/part-01.bin",
+          "sizeBytes": 47185920,
+          "sha256": "0082a2e6c6917f01b653b3995c3326138dc51a22be677ad7160a177467b4a50c"
+        },
+        {
+          "index": 2,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.hebnikud-v8-1.0.0/part-02.bin",
+          "sizeBytes": 47185920,
+          "sha256": "66ea5a0146397629a4b868b60135a4a6749d0b005d57dab0cd8f952baff04401"
+        },
+        {
+          "index": 3,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.hebnikud-v8-1.0.0/part-03.bin",
+          "sizeBytes": 47185920,
+          "sha256": "84f63d8bc1f980ad3d1039c963a0bfe3f022fb3ff09a1149ad286997ca88509f"
+        },
+        {
+          "index": 4,
+          "url": "https://yevenchik.github.io/masa-hamisparim-packs/voice-packs/voicepack.he.hebnikud-v8-1.0.0/part-04.bin",
+          "sizeBytes": 37428151,
+          "sha256": "ee80afccf940b7408f4faa4e689a06b6d4dd3423b66a31fd9b2008d7ccbdf6d9"
+        }
+      ],
+      "licenseSummary": "Apache 2.0 (showf/hebnikud-v8 INT8)"
+    }
+  ],
+  "manifestSigBase64": "twUyd4olIuaOdYdCzEA1KOKKMKpEiA41ZFoFW7oJgGniCDN7gkqK731bVZOd0Bk+qeG2HH8kENc2nNiRz1M5Ag=="
+}
