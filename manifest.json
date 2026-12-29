@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-28T10:54:57.646Z",
-  "expiresAt": "2027-06-26T10:54:57.646Z",
+  "generatedAt": "2026-12-29T01:37:08.824Z",
+  "expiresAt": "2027-06-27T01:37:08.824Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -26,5 +26,5 @@
       "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-28 בנושא רכבות, אוטובוסים וטיול בעיר"
     }
   ],
-  "manifestSigBase64": "U25SGvonFgH43Zsnc6tbKgKm+bEqp8N7OqUt3LiwzpRqg5NxRPNgXsFAjF5weBKjFRugwfz6YDrBgayEWaQEDw=="
+  "manifestSigBase64": "uPC2gkLOwkvbjFEBIvqm2BtNOd4Qu4muZDjCPPIvuFqND4rj9Y1hvgc0kJFDnlCQUcjtjMn48DjXlGP5rJeeBw=="
 }
