@@ -1,0 +1,10 @@
+{
+  "versionName": "4.1.20",
+  "buildNumber": 120,
+  "releasedAt": "2026-12-29T15:44:45Z",
+  "commitSha": "63e7201326b4f3879d468e40977f87ad6d73aa36",
+  "releaseUrl": "https://github.com/yevenchik/masa-hamisparim/releases/tag/tts-v4.0.0",
+  "androidApkUrl": "https://github.com/yevenchik/masa-hamisparim/releases/download/tts-v4.0.0/masa-hamisparim-android.apk",
+  "windowsReleaseUrl": "https://github.com/yevenchik/masa-hamisparim/releases/tag/tts-v4.0.0",
+  "notesHe": "עדכון חלק במקום השומר את כל ההתקדמות, המבחנים וקולות ההורים."
+}
