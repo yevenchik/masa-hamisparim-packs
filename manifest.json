@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-29T14:22:39.120Z",
-  "expiresAt": "2027-06-27T14:22:39.120Z",
+  "generatedAt": "2026-12-30T10:22:01.205Z",
+  "expiresAt": "2027-06-28T10:22:01.205Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -16,15 +16,15 @@
     },
     {
       "packId": "pack.ai.daily",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "discipline": "all",
       "minEngineVersion": "1.0.0",
-      "sizeBytes": 18463,
-      "sha256": "1f32dca0409788b55a8c48a6688c81ddc26b3b1bb80a8c20591c1c97cf57a4b6",
-      "ed25519SigBase64": "01SRo+vA9ppGU3RkdkCxffjGOua6mSoPpEh5MRT0+APZ2JKaueBBj0yYPMfuYuXTPzXGKI2UzugzUASZ0sSGDw==",
+      "sizeBytes": 36581,
+      "sha256": "464a5eedb9de2b78cb469191b3afbca187570c54c24c7f54d903672b6119cd57",
+      "ed25519SigBase64": "+5VibHDmnX7Nzc/t/yI/OYPO8k87RTAvkqYWmvQyUZUI+KBLXxrLI+LT+QRloNnplOOsmzN44DxTXTuTjE5YDg==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.ai.daily.json",
-      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-29 בנושא ניסויי מדע, מים ואנרגיה ירוקה"
+      "changelogHe": "8 שאלות חדשות ומאומתות ליום 2026-12-30 בנושא ספרייה, ספרים וסיפורי הרפתקאות"
     }
   ],
-  "manifestSigBase64": "Yz5O3N+oNOCpDxETYgBYgyOtBgDtbMG/1PVYQT/BGmzjtrvh2zm1Hy1I9mVQELzvQe/O5jsf4STm5D+NovbACA=="
+  "manifestSigBase64": "tARCHg5E/GatG/nqyVWlfBYrs4rSpCb5EsHbnp+FJktO/lrxgcUYN9G6pPCe2vgH07H8/XxpurEZCDBTwzkmCQ=="
 }
