@@ -1,8 +1,8 @@
 {
-  "versionName": "4.1.21",
-  "buildNumber": 121,
-  "releasedAt": "2026-12-31T12:27:25Z",
-  "commitSha": "d0d76b47fd943469295f3f2467f2c956066bac00",
+  "versionName": "4.1.22",
+  "buildNumber": 122,
+  "releasedAt": "2026-12-31T18:35:20Z",
+  "commitSha": "e9efe153aef87626223cb99961770b36fd2e089b",
   "releaseUrl": "https://github.com/yevenchik/masa-hamisparim/releases/tag/tts-v4.0.0",
   "androidApkUrl": "https://github.com/yevenchik/masa-hamisparim/releases/download/tts-v4.0.0/masa-hamisparim-android.apk",
   "windowsReleaseUrl": "https://github.com/yevenchik/masa-hamisparim/releases/tag/tts-v4.0.0",
