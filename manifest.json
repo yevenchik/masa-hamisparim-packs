@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-31T12:08:04.477Z",
-  "expiresAt": "2027-06-29T12:08:04.477Z",
+  "generatedAt": "2027-01-01T10:44:07.001Z",
+  "expiresAt": "2027-06-30T10:44:07.001Z",
   "packs": [
     {
       "packId": "pack.core.adventures",
@@ -16,15 +16,15 @@
     },
     {
       "packId": "pack.ai.daily",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "discipline": "all",
       "minEngineVersion": "1.0.0",
-      "sizeBytes": 22501,
-      "sha256": "b7f7287b911909084fa4c1c7ccc425ff11b569cc45d58eb67971cd984c1ed32c",
-      "ed25519SigBase64": "dmOIerS753L9Raz9H4X2NVaqtwiwhh4CVYzOq7FfaIMbnOxBTWLpeOqwAQPpbnO4HJUXkqUV0Jh4UEuQCpXuBg==",
+      "sizeBytes": 45901,
+      "sha256": "def9b401b9bd3d4f8d16040caa9095f501aae9a25ea198dbb111d7c0327ae050",
+      "ed25519SigBase64": "dzee6J+qeUR6wJospw18dPd2053f9GOcD3wla7tSxZNKOlcmCZ86IP9emSc75l7iCXBS9J+nHY80BBlgzlZxAA==",
       "downloadUrl": "https://yevenchik.github.io/masa-hamisparim-packs/pack.ai.daily.json",
-      "changelogHe": "8 שאלות סיפור מאומתות ליום 2026-12-31 (עברית טבעית וניקוד מלא לשלבים המוקדמים)"
+      "changelogHe": "8 שאלות סיפור מאומתות ליום 2027-01-01 (עברית טבעית וניקוד מלא לשלבים המוקדמים)"
     }
   ],
-  "manifestSigBase64": "BmMkkTJOdoskO2UUMGQSu1EUDGYsyzll6wxSGaEvrYilB4sqj0wOtT32Joot6UM3q3QQNCQ4K1KjPW2LWglWDQ=="
+  "manifestSigBase64": "1oIBES+OTlotBInKBW6tsFt6x5ZfqyGL/6A/u4N/h3PKnThPACHiNfWwHaswh7GF47uKbiF6w3Jn7y03WKAJBg=="
 }
